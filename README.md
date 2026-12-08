@@ -1,7 +1,6 @@
 # KHEJRI quantum task scheduler
 
 
-
 Every command is run from the repository root as `python -m khejri <command> [options]`;
 `python -m khejri` lists the commands and `python -m khejri <command> --help` gives the options of one.
 
