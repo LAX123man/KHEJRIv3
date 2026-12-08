@@ -35,7 +35,7 @@ dist/
 **/cache/
 
 # output of the commands: created when the code is run, never part of the repository
-results/
-results_*/
+# results/
+# results_*/
 runs/
 *.pdf
