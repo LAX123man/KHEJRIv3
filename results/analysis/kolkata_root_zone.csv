@@ -1,0 +1,3 @@
+depth_used_for_ibm_kolkata,in_root_zone_pct,fastest_pct,pairs_removed_pct
+transpiled depth on every QNode,13.016332574780417,0.0,59.64991462653283
+untranspiled depth on ibm_kolkata,92.67342398289173,86.10703294231307,70.17945810706935

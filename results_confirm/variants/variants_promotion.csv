@@ -1,0 +1,25 @@
+method,envs_better,P1,P2,P3,qualifies,mean_d_hv_pct,eligible,default
+KHEJRI w/o RZ,0,False,True,True,False,-0.02206300719488825,True,False
+KHEJRI placebo RZ,0,False,True,True,False,-0.027808305041409714,True,False
+KHEJRI w/o seeds,0,False,False,False,False,-6.5561463318471,True,False
+KHEJRI bare,0,False,False,False,False,-14.77686212581104,True,False
+KHEJRI w/o TRE,0,False,True,True,False,-0.06848385713121548,True,False
+KHEJRI w/o RB,0,False,True,False,False,0.03529037664794402,True,False
+KHEJRI w/o SRF,0,False,True,True,False,0.03614045675562452,True,False
+KHEJRI w/o restarts,0,False,True,True,False,0.01181612742173722,True,False
+KHEJRI w/o adaptation,0,False,True,True,False,-0.0155507881554998,True,False
+KHEJRI + random search,0,False,True,False,False,-0.8479472061332327,True,False
+KHEJRI-PBC,4,True,True,True,True,0.7510390374511458,True,True
+KHEJRI-PBC gate all,4,True,True,True,True,0.5192478437896392,True,False
+KHEJRI-PBC gate rz,1,False,True,False,False,-0.07924205126188946,True,False
+KHEJRI-PBC placebo RZ,0,False,False,True,False,-1.0780874080844298,True,False
+KHEJRI-PBC + NSGA-II phase,4,True,True,True,True,0.6949824123320717,True,False
+KHEJRI-PBC + KHEJRI phase,4,True,True,True,True,0.6838223111667533,True,False
+KHEJRI-PBC + random search phase,4,True,True,True,True,0.6602512909646829,True,False
+KHEJRI-PBC no dominance,4,True,True,True,True,0.7435796079508539,True,False
+NSGA-II matched,0,False,True,True,False,0.05207155786891893,False,False
+NSGA-II matched x2,4,True,True,True,True,0.17845245084478412,False,False
+NSGA-II seeded,0,False,True,True,False,0.02798592072395748,False,False
+NSGA-II RZ only,0,False,False,False,False,-5.403997882599913,False,False
+NSGA-II bare,0,False,False,False,False,-12.584353349490076,False,False
+NSGA-II matched + restarts,0,False,True,True,False,0.047367868575080116,False,False

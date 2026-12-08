@@ -1,0 +1,37 @@
+rule,env,method,covered,n,meaning
+eps,E1,QCOEM-like,1.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+eps,E1,QCOEM-like + RZ,0.03,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+eps,E1,NSGA-II,0.17,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+eps,E1,NSGA-II matched,0.07,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+eps,E1,Heuristic portfolio,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+eps,E1,EFT,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys
+eps,E2,QCOEM-like,0.25,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+eps,E2,QCOEM-like + RZ,0.48,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+eps,E2,NSGA-II,0.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+eps,E2,NSGA-II matched,0.1,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+eps,E2,Heuristic portfolio,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+eps,E2,EFT,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys
+eps,E4,QCOEM-like,0.23,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+eps,E4,QCOEM-like + RZ,0.58,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+eps,E4,NSGA-II,0.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+eps,E4,NSGA-II matched,0.09,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+eps,E4,Heuristic portfolio,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+eps,E4,EFT,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys
+aasf,E1,QCOEM-like,1.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+aasf,E1,QCOEM-like + RZ,0.03,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+aasf,E1,NSGA-II,0.21,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+aasf,E1,NSGA-II matched,0.01,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+aasf,E1,Heuristic portfolio,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+aasf,E1,EFT,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys
+aasf,E2,QCOEM-like,0.12,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+aasf,E2,QCOEM-like + RZ,0.23,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+aasf,E2,NSGA-II,0.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+aasf,E2,NSGA-II matched,0.03,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+aasf,E2,Heuristic portfolio,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+aasf,E2,EFT,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys
+aasf,E4,QCOEM-like,0.13,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like deploys
+aasf,E4,QCOEM-like + RZ,0.28,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule QCOEM-like + RZ deploys
+aasf,E4,NSGA-II,0.0,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II deploys
+aasf,E4,NSGA-II matched,0.09,100,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule NSGA-II matched deploys
+aasf,E4,Heuristic portfolio,0.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule Heuristic portfolio deploys
+aasf,E4,EFT,1.0,10,share of runs in which a schedule on KHEJRI's front strictly dominates the schedule EFT deploys

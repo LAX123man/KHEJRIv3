@@ -1,0 +1,41 @@
+statistic,max_rel_error,rows,env,versus,dz,mean_diff,sd_diff,note
+mean_diff,3.2894345440464645e-11,60.0,,,,,,
+dz,3.277630309347101e-11,60.0,,,,,,
+a12,0.0,60.0,,,,,,
+p,0.0,60.0,,,,,,
+p_holm,0.0,60.0,,,,,,
+wins,0.0,60.0,,,,,,
+n,0.0,60.0,,,,,,
+large dz,,,E1,EFT,205.2621283996855,0.40448689155455486,0.0019705870474408206,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,Heuristic portfolio,23.319692411881505,0.0063828717486899,0.0002737116611983181,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,KHEJRI w/o seeds,8.345268595657865,0.040397688172638134,0.0048407894496838,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,NSGA-II,8.975877984740086,0.20052017590988722,0.022339895467695985,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,NSGA-II seeded,5.747968264534475,0.00014086524153764657,2.4506962296016636e-05,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,QCOEM-like,11.450236479004246,0.17646016931913378,0.01541105021216814,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,QCOEM-like + RZ,12.91409526112807,0.047444166804089985,0.0036738281578964946,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E1,Random search,35.98649757365707,0.3865886302166731,0.010742602261456662,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,EFT,19.26463605757426,0.6507555541916842,0.03377980005678992,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,Heuristic portfolio,16.214603431414098,0.06377603191680974,0.003933246482812546,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,KHEJRI w/o seeds,12.226507774735918,0.10282728104118403,0.008410192258958836,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,NSGA-II,9.118076130678741,0.21323092102154567,0.023385516633723583,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,QCOEM-like,12.685393953147182,0.24408513417816557,0.019241431135657343,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,QCOEM-like + RZ,10.348167707114467,0.08923460696120625,0.008623227752663554,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E2,Random search,19.50150961514101,0.4893508917685557,0.025092974924803908,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,EFT,19.554900665822817,0.6471065352819242,0.033091783299769355,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,Heuristic portfolio,15.60352817991036,0.06537445227872266,0.004189722447702096,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,KHEJRI w/o seeds,10.214773408652963,0.10289665209203558,0.010073317143273246,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,NSGA-II,11.096798235126156,0.1988407328356195,0.017918748149011374,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,QCOEM-like,14.440383078395225,0.2341770200601066,0.016216814941043167,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,QCOEM-like + RZ,14.49934073645287,0.08492662953509618,0.0058572752429758195,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3,Random search,18.619011233214422,0.48905540816909576,0.02626645432689093,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,EFT,21.59853479219921,0.6450906104762014,0.029867332052042263,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,Heuristic portfolio,18.27608076241391,0.06750482672917443,0.0036936161317476244,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,KHEJRI w/o seeds,10.389694067968634,0.10209741620479526,0.009826797164274644,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,NSGA-II,11.843820211665859,0.19899343803610742,0.01680145717174126,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,QCOEM-like,11.636247155229887,0.23004965225873875,0.019770089891511407,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,QCOEM-like + RZ,9.67803181333487,0.08843939029841123,0.009138158667401265,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E3o,Random search,20.114841556628434,0.4882221748228586,0.024271738529403182,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E4,EFT,7.102665599952057,0.5921257367771069,0.08336669218681839,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E4,Heuristic portfolio,7.417607820078762,0.05848953129364207,0.007885228325945792,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E4,NSGA-II,5.548920319829728,0.190827939941908,0.034390102748450294,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"
+large dz,,,E4,Random search,8.677613273279752,0.42950604222996247,0.04949587273640143,"d_z = mean/sd of the 10 paired instance differences; a value this large means a small spread, not necessarily a large effect"

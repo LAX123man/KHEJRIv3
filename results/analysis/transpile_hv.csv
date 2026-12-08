@@ -1,0 +1,129 @@
+regime,env,method,hv
+K: 27-qubit QNode untranspiled,E1,EFT,1.1448758267259078
+K: 27-qubit QNode untranspiled,E1,Heuristic portfolio,1.2541083552934311
+K: 27-qubit QNode untranspiled,E1,KHEJRI,1.256219711416715
+K: 27-qubit QNode untranspiled,E1,KHEJRI w/o RZ,1.2561531941352027
+K: 27-qubit QNode untranspiled,E1,NSGA-II,1.204477791195723
+K: 27-qubit QNode untranspiled,E1,NSGA-II matched,1.256220355365189
+K: 27-qubit QNode untranspiled,E1,QCOEM-like,1.049282571763558
+K: 27-qubit QNode untranspiled,E1,QCOEM-like + RZ,1.2521254337162655
+K: 27-qubit QNode untranspiled,E2,EFT,1.0824651835946362
+K: 27-qubit QNode untranspiled,E2,Heuristic portfolio,1.3206773799128304
+K: 27-qubit QNode untranspiled,E2,KHEJRI,1.3246137186105504
+K: 27-qubit QNode untranspiled,E2,KHEJRI w/o RZ,1.3245662521055852
+K: 27-qubit QNode untranspiled,E2,NSGA-II,1.2252091468156405
+K: 27-qubit QNode untranspiled,E2,NSGA-II matched,1.324642208122262
+K: 27-qubit QNode untranspiled,E2,QCOEM-like,1.1082129923348858
+K: 27-qubit QNode untranspiled,E2,QCOEM-like + RZ,1.2893955464220153
+K: 27-qubit QNode untranspiled,E3,EFT,1.067936668346016
+K: 27-qubit QNode untranspiled,E3,Heuristic portfolio,1.3181405403700803
+K: 27-qubit QNode untranspiled,E3,KHEJRI,1.3224678557182343
+K: 27-qubit QNode untranspiled,E3,KHEJRI w/o RZ,1.32239051363259
+K: 27-qubit QNode untranspiled,E3,NSGA-II,1.2226245123295583
+K: 27-qubit QNode untranspiled,E3,NSGA-II matched,1.3225657182350692
+K: 27-qubit QNode untranspiled,E3,QCOEM-like,1.1127683919188782
+K: 27-qubit QNode untranspiled,E3,QCOEM-like + RZ,1.2866810204415402
+K: 27-qubit QNode untranspiled,E4,EFT,1.0279704184022997
+K: 27-qubit QNode untranspiled,E4,Heuristic portfolio,1.2818886191260532
+K: 27-qubit QNode untranspiled,E4,KHEJRI,1.2869597965766881
+K: 27-qubit QNode untranspiled,E4,KHEJRI w/o RZ,1.287313447518946
+K: 27-qubit QNode untranspiled,E4,NSGA-II,1.1876906235717763
+K: 27-qubit QNode untranspiled,E4,NSGA-II matched,1.2871240097430654
+K: 27-qubit QNode untranspiled,E4,QCOEM-like,1.081416882817734
+K: 27-qubit QNode untranspiled,E4,QCOEM-like + RZ,1.248554524483895
+T x 1.5: routing 50% worse,E1,EFT,0.9327589552375344
+T x 1.5: routing 50% worse,E1,Heuristic portfolio,1.1949438748661747
+T x 1.5: routing 50% worse,E1,KHEJRI,1.2033734866403218
+T x 1.5: routing 50% worse,E1,KHEJRI w/o RZ,1.202950396199867
+T x 1.5: routing 50% worse,E1,NSGA-II,1.0412583944968852
+T x 1.5: routing 50% worse,E1,NSGA-II matched,1.2034199040808364
+T x 1.5: routing 50% worse,E1,QCOEM-like,0.9954528590898313
+T x 1.5: routing 50% worse,E1,QCOEM-like + RZ,1.1639929759226566
+T x 1.5: routing 50% worse,E2,EFT,0.8245688763476922
+T x 1.5: routing 50% worse,E2,Heuristic portfolio,1.274545032252133
+T x 1.5: routing 50% worse,E2,KHEJRI,1.3048377286573793
+T x 1.5: routing 50% worse,E2,KHEJRI w/o RZ,1.3045635934089952
+T x 1.5: routing 50% worse,E2,NSGA-II,1.1037146039600334
+T x 1.5: routing 50% worse,E2,NSGA-II matched,1.3054314417862702
+T x 1.5: routing 50% worse,E2,QCOEM-like,1.0677769771480419
+T x 1.5: routing 50% worse,E2,QCOEM-like + RZ,1.219414354501454
+T x 1.5: routing 50% worse,E3,EFT,0.8092842828584301
+T x 1.5: routing 50% worse,E3,Heuristic portfolio,1.2693238660178765
+T x 1.5: routing 50% worse,E3,KHEJRI,1.300778351309977
+T x 1.5: routing 50% worse,E3,KHEJRI w/o RZ,1.301151869674012
+T x 1.5: routing 50% worse,E3,NSGA-II,1.1010733648523412
+T x 1.5: routing 50% worse,E3,NSGA-II matched,1.3016217379615564
+T x 1.5: routing 50% worse,E3,QCOEM-like,1.0771205527018732
+T x 1.5: routing 50% worse,E3,QCOEM-like + RZ,1.2168244290818557
+T x 1.5: routing 50% worse,E4,EFT,0.7390456094474829
+T x 1.5: routing 50% worse,E4,Heuristic portfolio,1.2182725594634212
+T x 1.5: routing 50% worse,E4,KHEJRI,1.2508172410578609
+T x 1.5: routing 50% worse,E4,KHEJRI w/o RZ,1.2505959136753773
+T x 1.5: routing 50% worse,E4,NSGA-II,1.057727427635156
+T x 1.5: routing 50% worse,E4,NSGA-II matched,1.2515250585620632
+T x 1.5: routing 50% worse,E4,QCOEM-like,1.0210798169322306
+T x 1.5: routing 50% worse,E4,QCOEM-like + RZ,1.1652951548227097
+T: transpiled everywhere,E1,EFT,0.9327589552375344
+T: transpiled everywhere,E1,Heuristic portfolio,1.1949438748661747
+T: transpiled everywhere,E1,KHEJRI,1.2033755545900433
+T: transpiled everywhere,E1,KHEJRI w/o RZ,1.202957335907258
+T: transpiled everywhere,E1,NSGA-II,1.0416447705387137
+T: transpiled everywhere,E1,NSGA-II matched,1.2034192411988167
+T: transpiled everywhere,E1,QCOEM-like,0.9959727242332879
+T: transpiled everywhere,E1,QCOEM-like + RZ,1.1633911857090538
+T: transpiled everywhere,E2,EFT,0.8245688763476926
+T: transpiled everywhere,E2,Heuristic portfolio,1.274545032252133
+T: transpiled everywhere,E2,KHEJRI,1.3045329279889608
+T: transpiled everywhere,E2,KHEJRI w/o RZ,1.3046050456805998
+T: transpiled everywhere,E2,NSGA-II,1.1037146039600334
+T: transpiled everywhere,E2,NSGA-II matched,1.3053921994750826
+T: transpiled everywhere,E2,QCOEM-like,1.068717830327868
+T: transpiled everywhere,E2,QCOEM-like + RZ,1.2188620236632408
+T: transpiled everywhere,E3,EFT,0.8092842828584302
+T: transpiled everywhere,E3,Heuristic portfolio,1.2693238660178765
+T: transpiled everywhere,E3,KHEJRI,1.300962678073831
+T: transpiled everywhere,E3,KHEJRI w/o RZ,1.3008698904739189
+T: transpiled everywhere,E3,NSGA-II,1.101122498299374
+T: transpiled everywhere,E3,NSGA-II matched,1.3016136963328198
+T: transpiled everywhere,E3,QCOEM-like,1.0777688328083284
+T: transpiled everywhere,E3,QCOEM-like + RZ,1.216942243256732
+T: transpiled everywhere,E4,EFT,0.7390456094474834
+T: transpiled everywhere,E4,Heuristic portfolio,1.2182725594634214
+T: transpiled everywhere,E4,KHEJRI,1.2507070840418844
+T: transpiled everywhere,E4,KHEJRI w/o RZ,1.2507607843802293
+T: transpiled everywhere,E4,NSGA-II,1.0577274276351563
+T: transpiled everywhere,E4,NSGA-II matched,1.2515144371528917
+T: transpiled everywhere,E4,QCOEM-like,1.0210798169322308
+T: transpiled everywhere,E4,QCOEM-like + RZ,1.1650268095671787
+U: untranspiled everywhere,E1,EFT,0.7413831842048659
+U: untranspiled everywhere,E1,Heuristic portfolio,1.1519043661343573
+U: untranspiled everywhere,E1,KHEJRI,1.1604248945723286
+U: untranspiled everywhere,E1,KHEJRI w/o RZ,1.1601660608978825
+U: untranspiled everywhere,E1,NSGA-II,0.8643694049922255
+U: untranspiled everywhere,E1,NSGA-II matched,1.1602691548631898
+U: untranspiled everywhere,E1,QCOEM-like,0.8399003973063961
+U: untranspiled everywhere,E1,QCOEM-like + RZ,1.075602408128323
+U: untranspiled everywhere,E2,EFT,0.6080157040901726
+U: untranspiled everywhere,E2,Heuristic portfolio,1.2188044261945064
+U: untranspiled everywhere,E2,KHEJRI,1.285367064612906
+U: untranspiled everywhere,E2,KHEJRI w/o RZ,1.284494763738587
+U: untranspiled everywhere,E2,NSGA-II,0.9484049373749363
+U: untranspiled everywhere,E2,NSGA-II matched,1.2862176843693784
+U: untranspiled everywhere,E2,QCOEM-like,0.9099660186804479
+U: untranspiled everywhere,E2,QCOEM-like + RZ,1.1453457738241135
+U: untranspiled everywhere,E3,EFT,0.5954427619613851
+U: untranspiled everywhere,E3,Heuristic portfolio,1.209256711137308
+U: untranspiled everywhere,E3,KHEJRI,1.2790360448906217
+U: untranspiled everywhere,E3,KHEJRI w/o RZ,1.278326733697019
+U: untranspiled everywhere,E3,NSGA-II,0.942841770058464
+U: untranspiled everywhere,E3,NSGA-II matched,1.2798395597676617
+U: untranspiled everywhere,E3,QCOEM-like,0.9085297957601013
+U: untranspiled everywhere,E3,QCOEM-like + RZ,1.141292644118666
+U: untranspiled everywhere,E4,EFT,0.5239946675825605
+U: untranspiled everywhere,E4,Heuristic portfolio,1.1494509563675455
+U: untranspiled everywhere,E4,KHEJRI,1.2175809038664132
+U: untranspiled everywhere,E4,KHEJRI w/o RZ,1.2171793683260104
+U: untranspiled everywhere,E4,NSGA-II,0.8847960363455906
+U: untranspiled everywhere,E4,NSGA-II matched,1.2187053099765415
+U: untranspiled everywhere,E4,QCOEM-like,0.847857150060823
+U: untranspiled everywhere,E4,QCOEM-like + RZ,1.0795093464771508

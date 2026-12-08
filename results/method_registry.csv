@@ -1,0 +1,31 @@
+method,engine,variation,seeds,rz,archive,restarts,tre,rb,srf,adaptive,crossover,population,searched,beam,work_factor
+KHEJRI,khejri,khejri,True,rz,50,True,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI w/o RZ,khejri,khejri,True,none,50,True,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI placebo RZ,khejri,khejri,True,placebo,50,True,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI w/o seeds,khejri,khejri,False,rz,50,True,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI bare,khejri,khejri,False,none,50,True,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI w/o TRE,khejri,khejri,True,rz,50,True,False,True,True,True,uniform,40,True,False,1.0
+KHEJRI w/o RB,khejri,khejri,True,rz,50,True,True,False,True,True,uniform,40,True,False,1.0
+KHEJRI w/o SRF,khejri,khejri,True,rz,50,True,True,True,False,True,uniform,40,True,False,1.0
+KHEJRI w/o restarts,khejri,khejri,True,rz,50,False,True,True,True,True,uniform,40,True,False,1.0
+KHEJRI w/o adaptation,khejri,khejri,True,rz,50,True,True,True,True,False,uniform,40,True,False,1.0
+NSGA-II matched,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,False,1.0
+NSGA-II seeded,khejri,nsga2,True,none,50,False,False,False,False,False,uniform,40,True,False,1.0
+NSGA-II RZ only,khejri,nsga2,False,rz,50,False,False,False,False,False,uniform,40,True,False,1.0
+NSGA-II bare,khejri,nsga2,False,none,50,False,False,False,False,False,uniform,40,True,False,1.0
+NSGA-II matched + restarts,khejri,nsga2,True,rz,50,True,False,False,True,False,uniform,40,True,False,1.0
+KHEJRI-PBC,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI-PBC gate all,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI-PBC gate rz,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI-PBC placebo RZ,khejri,nsga2,True,placebo,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI-PBC + NSGA-II phase,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI-PBC + KHEJRI phase,khejri,khejri,True,rz,50,True,True,True,True,True,uniform,40,True,True,1.0
+KHEJRI-PBC + random search phase,khejri,random,True,rz,50,False,False,False,False,False,uniform,40,True,True,1.0
+KHEJRI + random search,khejri,random,True,rz,50,False,False,False,False,False,uniform,40,True,False,1.0
+NSGA-II matched x2,khejri,nsga2,True,rz,50,False,False,False,False,False,uniform,40,True,False,2.0
+QCOEM-like,nsga,nsga2,False,none,50,False,False,False,False,False,two_point,40,True,,
+QCOEM-like + RZ,nsga,nsga2,False,rz,50,False,False,False,False,False,two_point,40,True,,
+NSGA-II,nsga,nsga2,1 EFT schedule,none,all non-dominated,False,False,False,False,False,uniform,40,True,,
+Random search,random,-,-,-,-,False,False,False,False,False,-,-,True,,
+Heuristic portfolio,heuristic,-,-,-,-,False,False,False,False,False,-,-,False,,
+EFT,heuristic,-,-,-,-,False,False,False,False,False,-,-,False,,

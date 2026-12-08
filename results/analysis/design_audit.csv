@@ -1,0 +1,8 @@
+experiment,rows,instances,seeds_per_instance,environments,methods,test_unit
+main,5600,10,10,5,13,instance mean (mean over seeds)
+fleets,13500,20,3,5,11,instance mean (mean over seeds)
+more_instances,2550,50,3,3,7,instance mean (mean over seeds)
+budget,1440,10,3,2,6,instance mean (mean over seeds)
+ablation,10800,30,6,4,15,instance mean (mean over seeds)
+transpile_sens,3200,10,3,4,8,instance mean (mean over seeds)
+eta,2880,10,2,5,3,instance mean (mean over seeds)

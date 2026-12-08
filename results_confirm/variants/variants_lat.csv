@@ -1,0 +1,25 @@
+method,E1,E2,E3,E3o,E4
+KHEJRI w/o RZ,-0.2***,+0.8,+0.5,+0.3,-0.3
+KHEJRI placebo RZ,-0.2***,+1.3,+0.1,+0.5,+0.1
+KHEJRI w/o seeds,+0.4***,+10.7***,+10.8***,+5.8***,+14.9***
+KHEJRI bare,+5.6***,+7.2***,+5.4***,+4.0***,+6.2***
+KHEJRI w/o TRE,-0.2***,+2.1*,+1.2,+0.2,+2.1
+KHEJRI w/o RB,+0.0,-0.1,-0.6,-1.3,-0.4
+KHEJRI w/o SRF,-0.0,-0.5,-1.1,-1.2,-1.1
+KHEJRI w/o restarts,+0.0,-0.2,-0.7,-0.9,-0.5
+KHEJRI w/o adaptation,-0.1,+1.5,+0.7,+0.3,-0.0
+KHEJRI + random search,-0.2***,+0.7,+0.2,+0.9,+0.7
+KHEJRI-PBC,+0.4***,-3.7***,-4.8***,-5.0***,-4.7***
+KHEJRI-PBC gate all,+0.4***,-0.6,+0.2,-1.7,-1.0
+KHEJRI-PBC gate rz,+0.4***,-8.6***,-9.4***,-9.8***,-9.1***
+KHEJRI-PBC placebo RZ,-3.3***,+18.2***,+17.0***,+16.0***,+11.0***
+KHEJRI-PBC + NSGA-II phase,+0.3***,-3.4***,-4.5***,-4.6***,-4.5***
+KHEJRI-PBC + KHEJRI phase,+0.4***,-3.1***,-4.6***,-4.7***,-4.8***
+KHEJRI-PBC + random search phase,+0.3***,-3.0***,-4.6***,-4.9***,-4.9***
+KHEJRI-PBC no dominance,+0.4***,-3.2***,-4.7***,-4.5***,-4.5***
+NSGA-II matched,-0.2***,-0.4,-1.3,-1.5,-1.3
+NSGA-II matched x2,-0.1*,+0.2,-1.7*,-1.5*,-1.6
+NSGA-II seeded,-0.2***,+0.1,-0.2,-1.3,-1.1
+NSGA-II RZ only,+0.3***,+4.7**,+2.1,-1.5,+8.3***
+NSGA-II bare,+3.5***,+2.6***,+1.4,+0.5,+2.5
+NSGA-II matched + restarts,-0.1**,+0.5,-0.7,-0.6,-0.4

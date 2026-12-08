@@ -1,0 +1,781 @@
+rule,env,front_of,deployed_by,covered,n
+aasf,E1,Heuristic portfolio,EFT,0.0,10
+aasf,E1,KHEJRI,EFT,0.0,10
+aasf,E1,KHEJRI placebo RZ,EFT,0.0,10
+aasf,E1,KHEJRI w/o RZ,EFT,0.0,10
+aasf,E1,KHEJRI w/o seeds,EFT,0.0,10
+aasf,E1,NSGA-II,EFT,0.0,10
+aasf,E1,NSGA-II matched,EFT,0.0,10
+aasf,E1,NSGA-II matched + restarts,EFT,0.0,10
+aasf,E1,NSGA-II seeded,EFT,0.0,10
+aasf,E1,QCOEM-like,EFT,0.0,10
+aasf,E1,QCOEM-like + RZ,EFT,0.0,10
+aasf,E1,Random search,EFT,0.0,10
+aasf,E1,EFT,Heuristic portfolio,0.0,10
+aasf,E1,KHEJRI,Heuristic portfolio,0.0,10
+aasf,E1,KHEJRI placebo RZ,Heuristic portfolio,0.0,10
+aasf,E1,KHEJRI w/o RZ,Heuristic portfolio,0.0,10
+aasf,E1,KHEJRI w/o seeds,Heuristic portfolio,0.0,10
+aasf,E1,NSGA-II,Heuristic portfolio,0.0,10
+aasf,E1,NSGA-II matched,Heuristic portfolio,0.0,10
+aasf,E1,NSGA-II matched + restarts,Heuristic portfolio,0.0,10
+aasf,E1,NSGA-II seeded,Heuristic portfolio,0.0,10
+aasf,E1,QCOEM-like,Heuristic portfolio,0.0,10
+aasf,E1,QCOEM-like + RZ,Heuristic portfolio,0.0,10
+aasf,E1,Random search,Heuristic portfolio,0.0,10
+aasf,E1,EFT,KHEJRI,0.0,100
+aasf,E1,Heuristic portfolio,KHEJRI,0.0,100
+aasf,E1,KHEJRI placebo RZ,KHEJRI,0.0,100
+aasf,E1,KHEJRI w/o RZ,KHEJRI,0.01,100
+aasf,E1,KHEJRI w/o seeds,KHEJRI,0.12,100
+aasf,E1,NSGA-II,KHEJRI,0.0,100
+aasf,E1,NSGA-II matched,KHEJRI,0.03,100
+aasf,E1,NSGA-II matched + restarts,KHEJRI,0.06,100
+aasf,E1,NSGA-II seeded,KHEJRI,0.0,100
+aasf,E1,QCOEM-like,KHEJRI,0.0,100
+aasf,E1,QCOEM-like + RZ,KHEJRI,0.05,100
+aasf,E1,Random search,KHEJRI,0.0,100
+aasf,E1,EFT,KHEJRI placebo RZ,0.0,100
+aasf,E1,Heuristic portfolio,KHEJRI placebo RZ,0.0,100
+aasf,E1,KHEJRI,KHEJRI placebo RZ,0.11,100
+aasf,E1,KHEJRI w/o RZ,KHEJRI placebo RZ,0.02,100
+aasf,E1,KHEJRI w/o seeds,KHEJRI placebo RZ,0.25,100
+aasf,E1,NSGA-II,KHEJRI placebo RZ,0.0,100
+aasf,E1,NSGA-II matched,KHEJRI placebo RZ,0.15,100
+aasf,E1,NSGA-II matched + restarts,KHEJRI placebo RZ,0.1,100
+aasf,E1,NSGA-II seeded,KHEJRI placebo RZ,0.12,100
+aasf,E1,QCOEM-like,KHEJRI placebo RZ,0.0,100
+aasf,E1,QCOEM-like + RZ,KHEJRI placebo RZ,0.2,100
+aasf,E1,Random search,KHEJRI placebo RZ,0.0,100
+aasf,E1,EFT,KHEJRI w/o RZ,0.0,100
+aasf,E1,Heuristic portfolio,KHEJRI w/o RZ,0.0,100
+aasf,E1,KHEJRI,KHEJRI w/o RZ,0.22,100
+aasf,E1,KHEJRI placebo RZ,KHEJRI w/o RZ,0.08,100
+aasf,E1,KHEJRI w/o seeds,KHEJRI w/o RZ,0.28,100
+aasf,E1,NSGA-II,KHEJRI w/o RZ,0.02,100
+aasf,E1,NSGA-II matched,KHEJRI w/o RZ,0.21,100
+aasf,E1,NSGA-II matched + restarts,KHEJRI w/o RZ,0.19,100
+aasf,E1,NSGA-II seeded,KHEJRI w/o RZ,0.11,100
+aasf,E1,QCOEM-like,KHEJRI w/o RZ,0.0,100
+aasf,E1,QCOEM-like + RZ,KHEJRI w/o RZ,0.28,100
+aasf,E1,Random search,KHEJRI w/o RZ,0.0,100
+aasf,E1,EFT,KHEJRI w/o seeds,0.0,100
+aasf,E1,Heuristic portfolio,KHEJRI w/o seeds,0.0,100
+aasf,E1,KHEJRI,KHEJRI w/o seeds,0.0,100
+aasf,E1,KHEJRI placebo RZ,KHEJRI w/o seeds,0.0,100
+aasf,E1,KHEJRI w/o RZ,KHEJRI w/o seeds,0.0,100
+aasf,E1,NSGA-II,KHEJRI w/o seeds,0.0,100
+aasf,E1,NSGA-II matched,KHEJRI w/o seeds,0.01,100
+aasf,E1,NSGA-II matched + restarts,KHEJRI w/o seeds,0.01,100
+aasf,E1,NSGA-II seeded,KHEJRI w/o seeds,0.0,100
+aasf,E1,QCOEM-like,KHEJRI w/o seeds,0.0,100
+aasf,E1,QCOEM-like + RZ,KHEJRI w/o seeds,0.01,100
+aasf,E1,Random search,KHEJRI w/o seeds,0.0,100
+aasf,E1,EFT,NSGA-II,0.0,100
+aasf,E1,Heuristic portfolio,NSGA-II,0.0,100
+aasf,E1,KHEJRI,NSGA-II,0.21,100
+aasf,E1,KHEJRI placebo RZ,NSGA-II,0.09,100
+aasf,E1,KHEJRI w/o RZ,NSGA-II,0.07,100
+aasf,E1,KHEJRI w/o seeds,NSGA-II,0.21,100
+aasf,E1,NSGA-II matched,NSGA-II,0.17,100
+aasf,E1,NSGA-II matched + restarts,NSGA-II,0.23,100
+aasf,E1,NSGA-II seeded,NSGA-II,0.18,100
+aasf,E1,QCOEM-like,NSGA-II,0.0,100
+aasf,E1,QCOEM-like + RZ,NSGA-II,0.16,100
+aasf,E1,Random search,NSGA-II,0.0,100
+aasf,E1,EFT,NSGA-II matched,0.0,100
+aasf,E1,Heuristic portfolio,NSGA-II matched,0.0,100
+aasf,E1,KHEJRI,NSGA-II matched,0.01,100
+aasf,E1,KHEJRI placebo RZ,NSGA-II matched,0.01,100
+aasf,E1,KHEJRI w/o RZ,NSGA-II matched,0.0,100
+aasf,E1,KHEJRI w/o seeds,NSGA-II matched,0.07,100
+aasf,E1,NSGA-II,NSGA-II matched,0.0,100
+aasf,E1,NSGA-II matched + restarts,NSGA-II matched,0.01,100
+aasf,E1,NSGA-II seeded,NSGA-II matched,0.04,100
+aasf,E1,QCOEM-like,NSGA-II matched,0.0,100
+aasf,E1,QCOEM-like + RZ,NSGA-II matched,0.07,100
+aasf,E1,Random search,NSGA-II matched,0.0,100
+aasf,E1,EFT,NSGA-II matched + restarts,0.0,100
+aasf,E1,Heuristic portfolio,NSGA-II matched + restarts,0.0,100
+aasf,E1,KHEJRI,NSGA-II matched + restarts,0.02,100
+aasf,E1,KHEJRI placebo RZ,NSGA-II matched + restarts,0.0,100
+aasf,E1,KHEJRI w/o RZ,NSGA-II matched + restarts,0.0,100
+aasf,E1,KHEJRI w/o seeds,NSGA-II matched + restarts,0.05,100
+aasf,E1,NSGA-II,NSGA-II matched + restarts,0.0,100
+aasf,E1,NSGA-II matched,NSGA-II matched + restarts,0.04,100
+aasf,E1,NSGA-II seeded,NSGA-II matched + restarts,0.01,100
+aasf,E1,QCOEM-like,NSGA-II matched + restarts,0.0,100
+aasf,E1,QCOEM-like + RZ,NSGA-II matched + restarts,0.04,100
+aasf,E1,Random search,NSGA-II matched + restarts,0.0,100
+aasf,E1,EFT,NSGA-II seeded,0.0,100
+aasf,E1,Heuristic portfolio,NSGA-II seeded,0.0,100
+aasf,E1,KHEJRI,NSGA-II seeded,0.14,100
+aasf,E1,KHEJRI placebo RZ,NSGA-II seeded,0.03,100
+aasf,E1,KHEJRI w/o RZ,NSGA-II seeded,0.0,100
+aasf,E1,KHEJRI w/o seeds,NSGA-II seeded,0.16,100
+aasf,E1,NSGA-II,NSGA-II seeded,0.0,100
+aasf,E1,NSGA-II matched,NSGA-II seeded,0.12,100
+aasf,E1,NSGA-II matched + restarts,NSGA-II seeded,0.1,100
+aasf,E1,QCOEM-like,NSGA-II seeded,0.0,100
+aasf,E1,QCOEM-like + RZ,NSGA-II seeded,0.15,100
+aasf,E1,Random search,NSGA-II seeded,0.0,100
+aasf,E1,EFT,QCOEM-like,0.0,100
+aasf,E1,Heuristic portfolio,QCOEM-like,0.49,100
+aasf,E1,KHEJRI,QCOEM-like,1.0,100
+aasf,E1,KHEJRI placebo RZ,QCOEM-like,1.0,100
+aasf,E1,KHEJRI w/o RZ,QCOEM-like,1.0,100
+aasf,E1,KHEJRI w/o seeds,QCOEM-like,1.0,100
+aasf,E1,NSGA-II,QCOEM-like,0.43,100
+aasf,E1,NSGA-II matched,QCOEM-like,1.0,100
+aasf,E1,NSGA-II matched + restarts,QCOEM-like,1.0,100
+aasf,E1,NSGA-II seeded,QCOEM-like,1.0,100
+aasf,E1,QCOEM-like + RZ,QCOEM-like,1.0,100
+aasf,E1,Random search,QCOEM-like,0.0,100
+aasf,E1,EFT,QCOEM-like + RZ,0.0,100
+aasf,E1,Heuristic portfolio,QCOEM-like + RZ,0.0,100
+aasf,E1,KHEJRI,QCOEM-like + RZ,0.03,100
+aasf,E1,KHEJRI placebo RZ,QCOEM-like + RZ,0.0,100
+aasf,E1,KHEJRI w/o RZ,QCOEM-like + RZ,0.0,100
+aasf,E1,KHEJRI w/o seeds,QCOEM-like + RZ,0.02,100
+aasf,E1,NSGA-II,QCOEM-like + RZ,0.0,100
+aasf,E1,NSGA-II matched,QCOEM-like + RZ,0.03,100
+aasf,E1,NSGA-II matched + restarts,QCOEM-like + RZ,0.04,100
+aasf,E1,NSGA-II seeded,QCOEM-like + RZ,0.01,100
+aasf,E1,QCOEM-like,QCOEM-like + RZ,0.0,100
+aasf,E1,Random search,QCOEM-like + RZ,0.0,100
+aasf,E1,EFT,Random search,0.0,100
+aasf,E1,Heuristic portfolio,Random search,0.17,100
+aasf,E1,KHEJRI,Random search,0.17,100
+aasf,E1,KHEJRI placebo RZ,Random search,0.17,100
+aasf,E1,KHEJRI w/o RZ,Random search,0.17,100
+aasf,E1,KHEJRI w/o seeds,Random search,0.17,100
+aasf,E1,NSGA-II,Random search,0.17,100
+aasf,E1,NSGA-II matched,Random search,0.17,100
+aasf,E1,NSGA-II matched + restarts,Random search,0.17,100
+aasf,E1,NSGA-II seeded,Random search,0.17,100
+aasf,E1,QCOEM-like,Random search,0.17,100
+aasf,E1,QCOEM-like + RZ,Random search,0.17,100
+aasf,E2,Heuristic portfolio,EFT,0.0,10
+aasf,E2,KHEJRI,EFT,1.0,10
+aasf,E2,KHEJRI placebo RZ,EFT,1.0,10
+aasf,E2,KHEJRI w/o RZ,EFT,1.0,10
+aasf,E2,KHEJRI w/o seeds,EFT,0.0,10
+aasf,E2,NSGA-II,EFT,1.0,10
+aasf,E2,NSGA-II matched,EFT,1.0,10
+aasf,E2,NSGA-II matched + restarts,EFT,1.0,10
+aasf,E2,NSGA-II seeded,EFT,1.0,10
+aasf,E2,QCOEM-like,EFT,0.0,10
+aasf,E2,QCOEM-like + RZ,EFT,0.0,10
+aasf,E2,Random search,EFT,0.0,10
+aasf,E2,EFT,Heuristic portfolio,0.0,10
+aasf,E2,KHEJRI,Heuristic portfolio,0.0,10
+aasf,E2,KHEJRI placebo RZ,Heuristic portfolio,0.0,10
+aasf,E2,KHEJRI w/o RZ,Heuristic portfolio,0.0,10
+aasf,E2,KHEJRI w/o seeds,Heuristic portfolio,0.0,10
+aasf,E2,NSGA-II,Heuristic portfolio,0.0,10
+aasf,E2,NSGA-II matched,Heuristic portfolio,0.0,10
+aasf,E2,NSGA-II matched + restarts,Heuristic portfolio,0.0,10
+aasf,E2,NSGA-II seeded,Heuristic portfolio,0.0,10
+aasf,E2,QCOEM-like,Heuristic portfolio,0.0,10
+aasf,E2,QCOEM-like + RZ,Heuristic portfolio,0.0,10
+aasf,E2,Random search,Heuristic portfolio,0.0,10
+aasf,E2,EFT,KHEJRI,0.0,100
+aasf,E2,Heuristic portfolio,KHEJRI,0.0,100
+aasf,E2,KHEJRI placebo RZ,KHEJRI,0.03,100
+aasf,E2,KHEJRI w/o RZ,KHEJRI,0.04,100
+aasf,E2,KHEJRI w/o seeds,KHEJRI,0.16,100
+aasf,E2,NSGA-II,KHEJRI,0.0,100
+aasf,E2,NSGA-II matched,KHEJRI,0.15,100
+aasf,E2,NSGA-II matched + restarts,KHEJRI,0.1,100
+aasf,E2,NSGA-II seeded,KHEJRI,0.08,100
+aasf,E2,QCOEM-like,KHEJRI,0.0,100
+aasf,E2,QCOEM-like + RZ,KHEJRI,0.29,100
+aasf,E2,Random search,KHEJRI,0.0,100
+aasf,E2,EFT,KHEJRI placebo RZ,0.0,100
+aasf,E2,Heuristic portfolio,KHEJRI placebo RZ,0.0,100
+aasf,E2,KHEJRI,KHEJRI placebo RZ,0.07,100
+aasf,E2,KHEJRI w/o RZ,KHEJRI placebo RZ,0.08,100
+aasf,E2,KHEJRI w/o seeds,KHEJRI placebo RZ,0.26,100
+aasf,E2,NSGA-II,KHEJRI placebo RZ,0.0,100
+aasf,E2,NSGA-II matched,KHEJRI placebo RZ,0.18,100
+aasf,E2,NSGA-II matched + restarts,KHEJRI placebo RZ,0.15,100
+aasf,E2,NSGA-II seeded,KHEJRI placebo RZ,0.11,100
+aasf,E2,QCOEM-like,KHEJRI placebo RZ,0.0,100
+aasf,E2,QCOEM-like + RZ,KHEJRI placebo RZ,0.42,100
+aasf,E2,Random search,KHEJRI placebo RZ,0.0,100
+aasf,E2,EFT,KHEJRI w/o RZ,0.0,100
+aasf,E2,Heuristic portfolio,KHEJRI w/o RZ,0.0,100
+aasf,E2,KHEJRI,KHEJRI w/o RZ,0.1,100
+aasf,E2,KHEJRI placebo RZ,KHEJRI w/o RZ,0.06,100
+aasf,E2,KHEJRI w/o seeds,KHEJRI w/o RZ,0.21,100
+aasf,E2,NSGA-II,KHEJRI w/o RZ,0.0,100
+aasf,E2,NSGA-II matched,KHEJRI w/o RZ,0.18,100
+aasf,E2,NSGA-II matched + restarts,KHEJRI w/o RZ,0.13,100
+aasf,E2,NSGA-II seeded,KHEJRI w/o RZ,0.08,100
+aasf,E2,QCOEM-like,KHEJRI w/o RZ,0.02,100
+aasf,E2,QCOEM-like + RZ,KHEJRI w/o RZ,0.35,100
+aasf,E2,Random search,KHEJRI w/o RZ,0.0,100
+aasf,E2,EFT,KHEJRI w/o seeds,0.0,100
+aasf,E2,Heuristic portfolio,KHEJRI w/o seeds,0.0,100
+aasf,E2,KHEJRI,KHEJRI w/o seeds,0.42,100
+aasf,E2,KHEJRI placebo RZ,KHEJRI w/o seeds,0.38,100
+aasf,E2,KHEJRI w/o RZ,KHEJRI w/o seeds,0.39,100
+aasf,E2,NSGA-II,KHEJRI w/o seeds,0.59,100
+aasf,E2,NSGA-II matched,KHEJRI w/o seeds,0.45,100
+aasf,E2,NSGA-II matched + restarts,KHEJRI w/o seeds,0.43,100
+aasf,E2,NSGA-II seeded,KHEJRI w/o seeds,0.37,100
+aasf,E2,QCOEM-like,KHEJRI w/o seeds,0.51,100
+aasf,E2,QCOEM-like + RZ,KHEJRI w/o seeds,0.29,100
+aasf,E2,Random search,KHEJRI w/o seeds,0.0,100
+aasf,E2,EFT,NSGA-II,0.0,100
+aasf,E2,Heuristic portfolio,NSGA-II,0.0,100
+aasf,E2,KHEJRI,NSGA-II,0.0,100
+aasf,E2,KHEJRI placebo RZ,NSGA-II,0.0,100
+aasf,E2,KHEJRI w/o RZ,NSGA-II,0.0,100
+aasf,E2,KHEJRI w/o seeds,NSGA-II,0.0,100
+aasf,E2,NSGA-II matched,NSGA-II,0.0,100
+aasf,E2,NSGA-II matched + restarts,NSGA-II,0.0,100
+aasf,E2,NSGA-II seeded,NSGA-II,0.0,100
+aasf,E2,QCOEM-like,NSGA-II,0.0,100
+aasf,E2,QCOEM-like + RZ,NSGA-II,0.0,100
+aasf,E2,Random search,NSGA-II,0.0,100
+aasf,E2,EFT,NSGA-II matched,0.0,100
+aasf,E2,Heuristic portfolio,NSGA-II matched,0.0,100
+aasf,E2,KHEJRI,NSGA-II matched,0.03,100
+aasf,E2,KHEJRI placebo RZ,NSGA-II matched,0.02,100
+aasf,E2,KHEJRI w/o RZ,NSGA-II matched,0.01,100
+aasf,E2,KHEJRI w/o seeds,NSGA-II matched,0.09,100
+aasf,E2,NSGA-II,NSGA-II matched,0.0,100
+aasf,E2,NSGA-II matched + restarts,NSGA-II matched,0.02,100
+aasf,E2,NSGA-II seeded,NSGA-II matched,0.04,100
+aasf,E2,QCOEM-like,NSGA-II matched,0.0,100
+aasf,E2,QCOEM-like + RZ,NSGA-II matched,0.27,100
+aasf,E2,Random search,NSGA-II matched,0.0,100
+aasf,E2,EFT,NSGA-II matched + restarts,0.0,100
+aasf,E2,Heuristic portfolio,NSGA-II matched + restarts,0.0,100
+aasf,E2,KHEJRI,NSGA-II matched + restarts,0.04,100
+aasf,E2,KHEJRI placebo RZ,NSGA-II matched + restarts,0.02,100
+aasf,E2,KHEJRI w/o RZ,NSGA-II matched + restarts,0.0,100
+aasf,E2,KHEJRI w/o seeds,NSGA-II matched + restarts,0.05,100
+aasf,E2,NSGA-II,NSGA-II matched + restarts,0.0,100
+aasf,E2,NSGA-II matched,NSGA-II matched + restarts,0.04,100
+aasf,E2,NSGA-II seeded,NSGA-II matched + restarts,0.04,100
+aasf,E2,QCOEM-like,NSGA-II matched + restarts,0.0,100
+aasf,E2,QCOEM-like + RZ,NSGA-II matched + restarts,0.22,100
+aasf,E2,Random search,NSGA-II matched + restarts,0.0,100
+aasf,E2,EFT,NSGA-II seeded,0.0,100
+aasf,E2,Heuristic portfolio,NSGA-II seeded,0.0,100
+aasf,E2,KHEJRI,NSGA-II seeded,0.07,100
+aasf,E2,KHEJRI placebo RZ,NSGA-II seeded,0.0,100
+aasf,E2,KHEJRI w/o RZ,NSGA-II seeded,0.03,100
+aasf,E2,KHEJRI w/o seeds,NSGA-II seeded,0.15,100
+aasf,E2,NSGA-II,NSGA-II seeded,0.01,100
+aasf,E2,NSGA-II matched,NSGA-II seeded,0.06,100
+aasf,E2,NSGA-II matched + restarts,NSGA-II seeded,0.04,100
+aasf,E2,QCOEM-like,NSGA-II seeded,0.0,100
+aasf,E2,QCOEM-like + RZ,NSGA-II seeded,0.3,100
+aasf,E2,Random search,NSGA-II seeded,0.0,100
+aasf,E2,EFT,QCOEM-like,0.0,100
+aasf,E2,Heuristic portfolio,QCOEM-like,0.0,100
+aasf,E2,KHEJRI,QCOEM-like,0.12,100
+aasf,E2,KHEJRI placebo RZ,QCOEM-like,0.11,100
+aasf,E2,KHEJRI w/o RZ,QCOEM-like,0.1,100
+aasf,E2,KHEJRI w/o seeds,QCOEM-like,0.01,100
+aasf,E2,NSGA-II,QCOEM-like,0.83,100
+aasf,E2,NSGA-II matched,QCOEM-like,0.12,100
+aasf,E2,NSGA-II matched + restarts,QCOEM-like,0.13,100
+aasf,E2,NSGA-II seeded,QCOEM-like,0.15,100
+aasf,E2,QCOEM-like + RZ,QCOEM-like,0.02,100
+aasf,E2,Random search,QCOEM-like,0.0,100
+aasf,E2,EFT,QCOEM-like + RZ,0.0,100
+aasf,E2,Heuristic portfolio,QCOEM-like + RZ,0.0,100
+aasf,E2,KHEJRI,QCOEM-like + RZ,0.23,100
+aasf,E2,KHEJRI placebo RZ,QCOEM-like + RZ,0.16,100
+aasf,E2,KHEJRI w/o RZ,QCOEM-like + RZ,0.25,100
+aasf,E2,KHEJRI w/o seeds,QCOEM-like + RZ,0.15,100
+aasf,E2,NSGA-II,QCOEM-like + RZ,0.37,100
+aasf,E2,NSGA-II matched,QCOEM-like + RZ,0.23,100
+aasf,E2,NSGA-II matched + restarts,QCOEM-like + RZ,0.27,100
+aasf,E2,NSGA-II seeded,QCOEM-like + RZ,0.27,100
+aasf,E2,QCOEM-like,QCOEM-like + RZ,0.27,100
+aasf,E2,Random search,QCOEM-like + RZ,0.0,100
+aasf,E2,EFT,Random search,0.0,100
+aasf,E2,Heuristic portfolio,Random search,0.0,100
+aasf,E2,KHEJRI,Random search,0.99,100
+aasf,E2,KHEJRI placebo RZ,Random search,0.99,100
+aasf,E2,KHEJRI w/o RZ,Random search,0.99,100
+aasf,E2,KHEJRI w/o seeds,Random search,0.85,100
+aasf,E2,NSGA-II,Random search,1.0,100
+aasf,E2,NSGA-II matched,Random search,1.0,100
+aasf,E2,NSGA-II matched + restarts,Random search,1.0,100
+aasf,E2,NSGA-II seeded,Random search,0.99,100
+aasf,E2,QCOEM-like,Random search,0.92,100
+aasf,E2,QCOEM-like + RZ,Random search,0.8,100
+aasf,E3,Heuristic portfolio,EFT,0.0,10
+aasf,E3,KHEJRI,EFT,1.0,10
+aasf,E3,KHEJRI placebo RZ,EFT,1.0,10
+aasf,E3,KHEJRI w/o RZ,EFT,1.0,10
+aasf,E3,KHEJRI w/o seeds,EFT,0.0,10
+aasf,E3,NSGA-II,EFT,1.0,10
+aasf,E3,NSGA-II matched,EFT,1.0,10
+aasf,E3,NSGA-II matched + restarts,EFT,1.0,10
+aasf,E3,NSGA-II seeded,EFT,1.0,10
+aasf,E3,QCOEM-like,EFT,0.3,10
+aasf,E3,QCOEM-like + RZ,EFT,0.0,10
+aasf,E3,Random search,EFT,0.0,10
+aasf,E3,EFT,Heuristic portfolio,0.0,10
+aasf,E3,KHEJRI,Heuristic portfolio,0.1,10
+aasf,E3,KHEJRI placebo RZ,Heuristic portfolio,0.1,10
+aasf,E3,KHEJRI w/o RZ,Heuristic portfolio,0.1,10
+aasf,E3,KHEJRI w/o seeds,Heuristic portfolio,0.1,10
+aasf,E3,NSGA-II,Heuristic portfolio,0.1,10
+aasf,E3,NSGA-II matched,Heuristic portfolio,0.1,10
+aasf,E3,NSGA-II matched + restarts,Heuristic portfolio,0.1,10
+aasf,E3,NSGA-II seeded,Heuristic portfolio,0.1,10
+aasf,E3,QCOEM-like,Heuristic portfolio,0.1,10
+aasf,E3,QCOEM-like + RZ,Heuristic portfolio,0.1,10
+aasf,E3,Random search,Heuristic portfolio,0.0,10
+aasf,E3,EFT,KHEJRI,0.0,100
+aasf,E3,Heuristic portfolio,KHEJRI,0.0,100
+aasf,E3,KHEJRI placebo RZ,KHEJRI,0.05,100
+aasf,E3,KHEJRI w/o RZ,KHEJRI,0.05,100
+aasf,E3,KHEJRI w/o seeds,KHEJRI,0.23,100
+aasf,E3,NSGA-II,KHEJRI,0.01,100
+aasf,E3,NSGA-II matched,KHEJRI,0.15,100
+aasf,E3,NSGA-II matched + restarts,KHEJRI,0.1,100
+aasf,E3,NSGA-II seeded,KHEJRI,0.1,100
+aasf,E3,QCOEM-like,KHEJRI,0.0,100
+aasf,E3,QCOEM-like + RZ,KHEJRI,0.39,100
+aasf,E3,Random search,KHEJRI,0.0,100
+aasf,E3,EFT,KHEJRI placebo RZ,0.0,100
+aasf,E3,Heuristic portfolio,KHEJRI placebo RZ,0.0,100
+aasf,E3,KHEJRI,KHEJRI placebo RZ,0.11,100
+aasf,E3,KHEJRI w/o RZ,KHEJRI placebo RZ,0.06,100
+aasf,E3,KHEJRI w/o seeds,KHEJRI placebo RZ,0.27,100
+aasf,E3,NSGA-II,KHEJRI placebo RZ,0.01,100
+aasf,E3,NSGA-II matched,KHEJRI placebo RZ,0.17,100
+aasf,E3,NSGA-II matched + restarts,KHEJRI placebo RZ,0.14,100
+aasf,E3,NSGA-II seeded,KHEJRI placebo RZ,0.14,100
+aasf,E3,QCOEM-like,KHEJRI placebo RZ,0.0,100
+aasf,E3,QCOEM-like + RZ,KHEJRI placebo RZ,0.4,100
+aasf,E3,Random search,KHEJRI placebo RZ,0.0,100
+aasf,E3,EFT,KHEJRI w/o RZ,0.0,100
+aasf,E3,Heuristic portfolio,KHEJRI w/o RZ,0.0,100
+aasf,E3,KHEJRI,KHEJRI w/o RZ,0.21,100
+aasf,E3,KHEJRI placebo RZ,KHEJRI w/o RZ,0.12,100
+aasf,E3,KHEJRI w/o seeds,KHEJRI w/o RZ,0.32,100
+aasf,E3,NSGA-II,KHEJRI w/o RZ,0.04,100
+aasf,E3,NSGA-II matched,KHEJRI w/o RZ,0.21,100
+aasf,E3,NSGA-II matched + restarts,KHEJRI w/o RZ,0.22,100
+aasf,E3,NSGA-II seeded,KHEJRI w/o RZ,0.21,100
+aasf,E3,QCOEM-like,KHEJRI w/o RZ,0.01,100
+aasf,E3,QCOEM-like + RZ,KHEJRI w/o RZ,0.52,100
+aasf,E3,Random search,KHEJRI w/o RZ,0.0,100
+aasf,E3,EFT,KHEJRI w/o seeds,0.0,100
+aasf,E3,Heuristic portfolio,KHEJRI w/o seeds,0.0,100
+aasf,E3,KHEJRI,KHEJRI w/o seeds,0.3,100
+aasf,E3,KHEJRI placebo RZ,KHEJRI w/o seeds,0.27,100
+aasf,E3,KHEJRI w/o RZ,KHEJRI w/o seeds,0.23,100
+aasf,E3,NSGA-II,KHEJRI w/o seeds,0.68,100
+aasf,E3,NSGA-II matched,KHEJRI w/o seeds,0.41,100
+aasf,E3,NSGA-II matched + restarts,KHEJRI w/o seeds,0.4,100
+aasf,E3,NSGA-II seeded,KHEJRI w/o seeds,0.34,100
+aasf,E3,QCOEM-like,KHEJRI w/o seeds,0.48,100
+aasf,E3,QCOEM-like + RZ,KHEJRI w/o seeds,0.2,100
+aasf,E3,Random search,KHEJRI w/o seeds,0.0,100
+aasf,E3,EFT,NSGA-II,0.0,100
+aasf,E3,Heuristic portfolio,NSGA-II,0.0,100
+aasf,E3,KHEJRI,NSGA-II,0.0,100
+aasf,E3,KHEJRI placebo RZ,NSGA-II,0.0,100
+aasf,E3,KHEJRI w/o RZ,NSGA-II,0.0,100
+aasf,E3,KHEJRI w/o seeds,NSGA-II,0.0,100
+aasf,E3,NSGA-II matched,NSGA-II,0.0,100
+aasf,E3,NSGA-II matched + restarts,NSGA-II,0.0,100
+aasf,E3,NSGA-II seeded,NSGA-II,0.0,100
+aasf,E3,QCOEM-like,NSGA-II,0.0,100
+aasf,E3,QCOEM-like + RZ,NSGA-II,0.0,100
+aasf,E3,Random search,NSGA-II,0.0,100
+aasf,E3,EFT,NSGA-II matched,0.0,100
+aasf,E3,Heuristic portfolio,NSGA-II matched,0.0,100
+aasf,E3,KHEJRI,NSGA-II matched,0.03,100
+aasf,E3,KHEJRI placebo RZ,NSGA-II matched,0.0,100
+aasf,E3,KHEJRI w/o RZ,NSGA-II matched,0.01,100
+aasf,E3,KHEJRI w/o seeds,NSGA-II matched,0.07,100
+aasf,E3,NSGA-II,NSGA-II matched,0.01,100
+aasf,E3,NSGA-II matched + restarts,NSGA-II matched,0.02,100
+aasf,E3,NSGA-II seeded,NSGA-II matched,0.01,100
+aasf,E3,QCOEM-like,NSGA-II matched,0.0,100
+aasf,E3,QCOEM-like + RZ,NSGA-II matched,0.22,100
+aasf,E3,Random search,NSGA-II matched,0.0,100
+aasf,E3,EFT,NSGA-II matched + restarts,0.0,100
+aasf,E3,Heuristic portfolio,NSGA-II matched + restarts,0.0,100
+aasf,E3,KHEJRI,NSGA-II matched + restarts,0.05,100
+aasf,E3,KHEJRI placebo RZ,NSGA-II matched + restarts,0.04,100
+aasf,E3,KHEJRI w/o RZ,NSGA-II matched + restarts,0.01,100
+aasf,E3,KHEJRI w/o seeds,NSGA-II matched + restarts,0.13,100
+aasf,E3,NSGA-II,NSGA-II matched + restarts,0.0,100
+aasf,E3,NSGA-II matched,NSGA-II matched + restarts,0.08,100
+aasf,E3,NSGA-II seeded,NSGA-II matched + restarts,0.04,100
+aasf,E3,QCOEM-like,NSGA-II matched + restarts,0.0,100
+aasf,E3,QCOEM-like + RZ,NSGA-II matched + restarts,0.3,100
+aasf,E3,Random search,NSGA-II matched + restarts,0.0,100
+aasf,E3,EFT,NSGA-II seeded,0.0,100
+aasf,E3,Heuristic portfolio,NSGA-II seeded,0.0,100
+aasf,E3,KHEJRI,NSGA-II seeded,0.07,100
+aasf,E3,KHEJRI placebo RZ,NSGA-II seeded,0.01,100
+aasf,E3,KHEJRI w/o RZ,NSGA-II seeded,0.03,100
+aasf,E3,KHEJRI w/o seeds,NSGA-II seeded,0.15,100
+aasf,E3,NSGA-II,NSGA-II seeded,0.0,100
+aasf,E3,NSGA-II matched,NSGA-II seeded,0.09,100
+aasf,E3,NSGA-II matched + restarts,NSGA-II seeded,0.09,100
+aasf,E3,QCOEM-like,NSGA-II seeded,0.0,100
+aasf,E3,QCOEM-like + RZ,NSGA-II seeded,0.32,100
+aasf,E3,Random search,NSGA-II seeded,0.0,100
+aasf,E3,EFT,QCOEM-like,0.0,100
+aasf,E3,Heuristic portfolio,QCOEM-like,0.0,100
+aasf,E3,KHEJRI,QCOEM-like,0.07,100
+aasf,E3,KHEJRI placebo RZ,QCOEM-like,0.06,100
+aasf,E3,KHEJRI w/o RZ,QCOEM-like,0.08,100
+aasf,E3,KHEJRI w/o seeds,QCOEM-like,0.0,100
+aasf,E3,NSGA-II,QCOEM-like,0.78,100
+aasf,E3,NSGA-II matched,QCOEM-like,0.08,100
+aasf,E3,NSGA-II matched + restarts,QCOEM-like,0.05,100
+aasf,E3,NSGA-II seeded,QCOEM-like,0.09,100
+aasf,E3,QCOEM-like + RZ,QCOEM-like,0.02,100
+aasf,E3,Random search,QCOEM-like,0.0,100
+aasf,E3,EFT,QCOEM-like + RZ,0.0,100
+aasf,E3,Heuristic portfolio,QCOEM-like + RZ,0.0,100
+aasf,E3,KHEJRI,QCOEM-like + RZ,0.13,100
+aasf,E3,KHEJRI placebo RZ,QCOEM-like + RZ,0.11,100
+aasf,E3,KHEJRI w/o RZ,QCOEM-like + RZ,0.13,100
+aasf,E3,KHEJRI w/o seeds,QCOEM-like + RZ,0.17,100
+aasf,E3,NSGA-II,QCOEM-like + RZ,0.26,100
+aasf,E3,NSGA-II matched,QCOEM-like + RZ,0.21,100
+aasf,E3,NSGA-II matched + restarts,QCOEM-like + RZ,0.21,100
+aasf,E3,NSGA-II seeded,QCOEM-like + RZ,0.24,100
+aasf,E3,QCOEM-like,QCOEM-like + RZ,0.13,100
+aasf,E3,Random search,QCOEM-like + RZ,0.0,100
+aasf,E3,EFT,Random search,0.0,100
+aasf,E3,Heuristic portfolio,Random search,0.0,100
+aasf,E3,KHEJRI,Random search,1.0,100
+aasf,E3,KHEJRI placebo RZ,Random search,0.99,100
+aasf,E3,KHEJRI w/o RZ,Random search,1.0,100
+aasf,E3,KHEJRI w/o seeds,Random search,0.8,100
+aasf,E3,NSGA-II,Random search,1.0,100
+aasf,E3,NSGA-II matched,Random search,1.0,100
+aasf,E3,NSGA-II matched + restarts,Random search,0.98,100
+aasf,E3,NSGA-II seeded,Random search,0.98,100
+aasf,E3,QCOEM-like,Random search,0.89,100
+aasf,E3,QCOEM-like + RZ,Random search,0.69,100
+aasf,E3o,Heuristic portfolio,EFT,0.0,10
+aasf,E3o,KHEJRI,EFT,0.8,10
+aasf,E3o,KHEJRI placebo RZ,EFT,1.0,10
+aasf,E3o,KHEJRI w/o RZ,EFT,1.0,10
+aasf,E3o,KHEJRI w/o seeds,EFT,0.0,10
+aasf,E3o,NSGA-II,EFT,1.0,10
+aasf,E3o,NSGA-II matched,EFT,0.9,10
+aasf,E3o,NSGA-II matched + restarts,EFT,1.0,10
+aasf,E3o,NSGA-II seeded,EFT,1.0,10
+aasf,E3o,QCOEM-like,EFT,0.1,10
+aasf,E3o,QCOEM-like + RZ,EFT,0.0,10
+aasf,E3o,Random search,EFT,0.0,10
+aasf,E3o,EFT,Heuristic portfolio,0.0,10
+aasf,E3o,KHEJRI,Heuristic portfolio,0.1,10
+aasf,E3o,KHEJRI placebo RZ,Heuristic portfolio,0.1,10
+aasf,E3o,KHEJRI w/o RZ,Heuristic portfolio,0.1,10
+aasf,E3o,KHEJRI w/o seeds,Heuristic portfolio,0.1,10
+aasf,E3o,NSGA-II,Heuristic portfolio,0.1,10
+aasf,E3o,NSGA-II matched,Heuristic portfolio,0.1,10
+aasf,E3o,NSGA-II matched + restarts,Heuristic portfolio,0.1,10
+aasf,E3o,NSGA-II seeded,Heuristic portfolio,0.1,10
+aasf,E3o,QCOEM-like,Heuristic portfolio,0.1,10
+aasf,E3o,QCOEM-like + RZ,Heuristic portfolio,0.1,10
+aasf,E3o,Random search,Heuristic portfolio,0.0,10
+aasf,E3o,EFT,KHEJRI,0.0,100
+aasf,E3o,Heuristic portfolio,KHEJRI,0.0,100
+aasf,E3o,KHEJRI placebo RZ,KHEJRI,0.05,100
+aasf,E3o,KHEJRI w/o RZ,KHEJRI,0.06,100
+aasf,E3o,KHEJRI w/o seeds,KHEJRI,0.2,100
+aasf,E3o,NSGA-II,KHEJRI,0.02,100
+aasf,E3o,NSGA-II matched,KHEJRI,0.1,100
+aasf,E3o,NSGA-II matched + restarts,KHEJRI,0.11,100
+aasf,E3o,NSGA-II seeded,KHEJRI,0.17,100
+aasf,E3o,QCOEM-like,KHEJRI,0.02,100
+aasf,E3o,QCOEM-like + RZ,KHEJRI,0.44,100
+aasf,E3o,Random search,KHEJRI,0.0,100
+aasf,E3o,EFT,KHEJRI placebo RZ,0.0,100
+aasf,E3o,Heuristic portfolio,KHEJRI placebo RZ,0.0,100
+aasf,E3o,KHEJRI,KHEJRI placebo RZ,0.15,100
+aasf,E3o,KHEJRI w/o RZ,KHEJRI placebo RZ,0.11,100
+aasf,E3o,KHEJRI w/o seeds,KHEJRI placebo RZ,0.3,100
+aasf,E3o,NSGA-II,KHEJRI placebo RZ,0.03,100
+aasf,E3o,NSGA-II matched,KHEJRI placebo RZ,0.18,100
+aasf,E3o,NSGA-II matched + restarts,KHEJRI placebo RZ,0.22,100
+aasf,E3o,NSGA-II seeded,KHEJRI placebo RZ,0.17,100
+aasf,E3o,QCOEM-like,KHEJRI placebo RZ,0.02,100
+aasf,E3o,QCOEM-like + RZ,KHEJRI placebo RZ,0.47,100
+aasf,E3o,Random search,KHEJRI placebo RZ,0.0,100
+aasf,E3o,EFT,KHEJRI w/o RZ,0.0,100
+aasf,E3o,Heuristic portfolio,KHEJRI w/o RZ,0.0,100
+aasf,E3o,KHEJRI,KHEJRI w/o RZ,0.13,100
+aasf,E3o,KHEJRI placebo RZ,KHEJRI w/o RZ,0.09,100
+aasf,E3o,KHEJRI w/o seeds,KHEJRI w/o RZ,0.3,100
+aasf,E3o,NSGA-II,KHEJRI w/o RZ,0.01,100
+aasf,E3o,NSGA-II matched,KHEJRI w/o RZ,0.16,100
+aasf,E3o,NSGA-II matched + restarts,KHEJRI w/o RZ,0.11,100
+aasf,E3o,NSGA-II seeded,KHEJRI w/o RZ,0.15,100
+aasf,E3o,QCOEM-like,KHEJRI w/o RZ,0.01,100
+aasf,E3o,QCOEM-like + RZ,KHEJRI w/o RZ,0.54,100
+aasf,E3o,Random search,KHEJRI w/o RZ,0.0,100
+aasf,E3o,EFT,KHEJRI w/o seeds,0.0,100
+aasf,E3o,Heuristic portfolio,KHEJRI w/o seeds,0.0,100
+aasf,E3o,KHEJRI,KHEJRI w/o seeds,0.29,100
+aasf,E3o,KHEJRI placebo RZ,KHEJRI w/o seeds,0.27,100
+aasf,E3o,KHEJRI w/o RZ,KHEJRI w/o seeds,0.26,100
+aasf,E3o,NSGA-II,KHEJRI w/o seeds,0.64,100
+aasf,E3o,NSGA-II matched,KHEJRI w/o seeds,0.34,100
+aasf,E3o,NSGA-II matched + restarts,KHEJRI w/o seeds,0.37,100
+aasf,E3o,NSGA-II seeded,KHEJRI w/o seeds,0.38,100
+aasf,E3o,QCOEM-like,KHEJRI w/o seeds,0.43,100
+aasf,E3o,QCOEM-like + RZ,KHEJRI w/o seeds,0.33,100
+aasf,E3o,Random search,KHEJRI w/o seeds,0.0,100
+aasf,E3o,EFT,NSGA-II,0.0,100
+aasf,E3o,Heuristic portfolio,NSGA-II,0.0,100
+aasf,E3o,KHEJRI,NSGA-II,0.0,100
+aasf,E3o,KHEJRI placebo RZ,NSGA-II,0.0,100
+aasf,E3o,KHEJRI w/o RZ,NSGA-II,0.0,100
+aasf,E3o,KHEJRI w/o seeds,NSGA-II,0.0,100
+aasf,E3o,NSGA-II matched,NSGA-II,0.0,100
+aasf,E3o,NSGA-II matched + restarts,NSGA-II,0.0,100
+aasf,E3o,NSGA-II seeded,NSGA-II,0.0,100
+aasf,E3o,QCOEM-like,NSGA-II,0.02,100
+aasf,E3o,QCOEM-like + RZ,NSGA-II,0.0,100
+aasf,E3o,Random search,NSGA-II,0.0,100
+aasf,E3o,EFT,NSGA-II matched,0.0,100
+aasf,E3o,Heuristic portfolio,NSGA-II matched,0.0,100
+aasf,E3o,KHEJRI,NSGA-II matched,0.03,100
+aasf,E3o,KHEJRI placebo RZ,NSGA-II matched,0.0,100
+aasf,E3o,KHEJRI w/o RZ,NSGA-II matched,0.01,100
+aasf,E3o,KHEJRI w/o seeds,NSGA-II matched,0.18,100
+aasf,E3o,NSGA-II,NSGA-II matched,0.01,100
+aasf,E3o,NSGA-II matched + restarts,NSGA-II matched,0.04,100
+aasf,E3o,NSGA-II seeded,NSGA-II matched,0.03,100
+aasf,E3o,QCOEM-like,NSGA-II matched,0.0,100
+aasf,E3o,QCOEM-like + RZ,NSGA-II matched,0.27,100
+aasf,E3o,Random search,NSGA-II matched,0.0,100
+aasf,E3o,EFT,NSGA-II matched + restarts,0.0,100
+aasf,E3o,Heuristic portfolio,NSGA-II matched + restarts,0.0,100
+aasf,E3o,KHEJRI,NSGA-II matched + restarts,0.06,100
+aasf,E3o,KHEJRI placebo RZ,NSGA-II matched + restarts,0.01,100
+aasf,E3o,KHEJRI w/o RZ,NSGA-II matched + restarts,0.05,100
+aasf,E3o,KHEJRI w/o seeds,NSGA-II matched + restarts,0.21,100
+aasf,E3o,NSGA-II,NSGA-II matched + restarts,0.0,100
+aasf,E3o,NSGA-II matched,NSGA-II matched + restarts,0.01,100
+aasf,E3o,NSGA-II seeded,NSGA-II matched + restarts,0.08,100
+aasf,E3o,QCOEM-like,NSGA-II matched + restarts,0.0,100
+aasf,E3o,QCOEM-like + RZ,NSGA-II matched + restarts,0.27,100
+aasf,E3o,Random search,NSGA-II matched + restarts,0.0,100
+aasf,E3o,EFT,NSGA-II seeded,0.0,100
+aasf,E3o,Heuristic portfolio,NSGA-II seeded,0.0,100
+aasf,E3o,KHEJRI,NSGA-II seeded,0.05,100
+aasf,E3o,KHEJRI placebo RZ,NSGA-II seeded,0.01,100
+aasf,E3o,KHEJRI w/o RZ,NSGA-II seeded,0.04,100
+aasf,E3o,KHEJRI w/o seeds,NSGA-II seeded,0.11,100
+aasf,E3o,NSGA-II,NSGA-II seeded,0.0,100
+aasf,E3o,NSGA-II matched,NSGA-II seeded,0.07,100
+aasf,E3o,NSGA-II matched + restarts,NSGA-II seeded,0.03,100
+aasf,E3o,QCOEM-like,NSGA-II seeded,0.0,100
+aasf,E3o,QCOEM-like + RZ,NSGA-II seeded,0.29,100
+aasf,E3o,Random search,NSGA-II seeded,0.0,100
+aasf,E3o,EFT,QCOEM-like,0.0,100
+aasf,E3o,Heuristic portfolio,QCOEM-like,0.0,100
+aasf,E3o,KHEJRI,QCOEM-like,0.05,100
+aasf,E3o,KHEJRI placebo RZ,QCOEM-like,0.06,100
+aasf,E3o,KHEJRI w/o RZ,QCOEM-like,0.07,100
+aasf,E3o,KHEJRI w/o seeds,QCOEM-like,0.01,100
+aasf,E3o,NSGA-II,QCOEM-like,0.68,100
+aasf,E3o,NSGA-II matched,QCOEM-like,0.13,100
+aasf,E3o,NSGA-II matched + restarts,QCOEM-like,0.13,100
+aasf,E3o,NSGA-II seeded,QCOEM-like,0.1,100
+aasf,E3o,QCOEM-like + RZ,QCOEM-like,0.02,100
+aasf,E3o,Random search,QCOEM-like,0.0,100
+aasf,E3o,EFT,QCOEM-like + RZ,0.0,100
+aasf,E3o,Heuristic portfolio,QCOEM-like + RZ,0.0,100
+aasf,E3o,KHEJRI,QCOEM-like + RZ,0.1,100
+aasf,E3o,KHEJRI placebo RZ,QCOEM-like + RZ,0.08,100
+aasf,E3o,KHEJRI w/o RZ,QCOEM-like + RZ,0.1,100
+aasf,E3o,KHEJRI w/o seeds,QCOEM-like + RZ,0.15,100
+aasf,E3o,NSGA-II,QCOEM-like + RZ,0.16,100
+aasf,E3o,NSGA-II matched,QCOEM-like + RZ,0.2,100
+aasf,E3o,NSGA-II matched + restarts,QCOEM-like + RZ,0.13,100
+aasf,E3o,NSGA-II seeded,QCOEM-like + RZ,0.2,100
+aasf,E3o,QCOEM-like,QCOEM-like + RZ,0.16,100
+aasf,E3o,Random search,QCOEM-like + RZ,0.0,100
+aasf,E3o,EFT,Random search,0.0,100
+aasf,E3o,Heuristic portfolio,Random search,0.0,100
+aasf,E3o,KHEJRI,Random search,0.98,100
+aasf,E3o,KHEJRI placebo RZ,Random search,0.98,100
+aasf,E3o,KHEJRI w/o RZ,Random search,0.99,100
+aasf,E3o,KHEJRI w/o seeds,Random search,0.83,100
+aasf,E3o,NSGA-II,Random search,1.0,100
+aasf,E3o,NSGA-II matched,Random search,0.98,100
+aasf,E3o,NSGA-II matched + restarts,Random search,0.99,100
+aasf,E3o,NSGA-II seeded,Random search,0.98,100
+aasf,E3o,QCOEM-like,Random search,0.86,100
+aasf,E3o,QCOEM-like + RZ,Random search,0.76,100
+aasf,E4,Heuristic portfolio,EFT,0.0,10
+aasf,E4,KHEJRI,EFT,1.0,10
+aasf,E4,KHEJRI placebo RZ,EFT,0.9,10
+aasf,E4,KHEJRI w/o RZ,EFT,0.9,10
+aasf,E4,KHEJRI w/o seeds,EFT,0.0,10
+aasf,E4,NSGA-II,EFT,1.0,10
+aasf,E4,NSGA-II matched,EFT,1.0,10
+aasf,E4,NSGA-II matched + restarts,EFT,0.9,10
+aasf,E4,NSGA-II seeded,EFT,1.0,10
+aasf,E4,QCOEM-like,EFT,0.1,10
+aasf,E4,QCOEM-like + RZ,EFT,0.0,10
+aasf,E4,Random search,EFT,0.0,10
+aasf,E4,EFT,Heuristic portfolio,0.0,10
+aasf,E4,KHEJRI,Heuristic portfolio,0.0,10
+aasf,E4,KHEJRI placebo RZ,Heuristic portfolio,0.0,10
+aasf,E4,KHEJRI w/o RZ,Heuristic portfolio,0.0,10
+aasf,E4,KHEJRI w/o seeds,Heuristic portfolio,0.0,10
+aasf,E4,NSGA-II,Heuristic portfolio,0.0,10
+aasf,E4,NSGA-II matched,Heuristic portfolio,0.0,10
+aasf,E4,NSGA-II matched + restarts,Heuristic portfolio,0.0,10
+aasf,E4,NSGA-II seeded,Heuristic portfolio,0.0,10
+aasf,E4,QCOEM-like,Heuristic portfolio,0.0,10
+aasf,E4,QCOEM-like + RZ,Heuristic portfolio,0.0,10
+aasf,E4,Random search,Heuristic portfolio,0.0,10
+aasf,E4,EFT,KHEJRI,0.0,100
+aasf,E4,Heuristic portfolio,KHEJRI,0.0,100
+aasf,E4,KHEJRI placebo RZ,KHEJRI,0.05,100
+aasf,E4,KHEJRI w/o RZ,KHEJRI,0.07,100
+aasf,E4,KHEJRI w/o seeds,KHEJRI,0.16,100
+aasf,E4,NSGA-II,KHEJRI,0.01,100
+aasf,E4,NSGA-II matched,KHEJRI,0.11,100
+aasf,E4,NSGA-II matched + restarts,KHEJRI,0.11,100
+aasf,E4,NSGA-II seeded,KHEJRI,0.11,100
+aasf,E4,QCOEM-like,KHEJRI,0.01,100
+aasf,E4,QCOEM-like + RZ,KHEJRI,0.26,100
+aasf,E4,Random search,KHEJRI,0.0,100
+aasf,E4,EFT,KHEJRI placebo RZ,0.0,100
+aasf,E4,Heuristic portfolio,KHEJRI placebo RZ,0.0,100
+aasf,E4,KHEJRI,KHEJRI placebo RZ,0.15,100
+aasf,E4,KHEJRI w/o RZ,KHEJRI placebo RZ,0.13,100
+aasf,E4,KHEJRI w/o seeds,KHEJRI placebo RZ,0.22,100
+aasf,E4,NSGA-II,KHEJRI placebo RZ,0.02,100
+aasf,E4,NSGA-II matched,KHEJRI placebo RZ,0.19,100
+aasf,E4,NSGA-II matched + restarts,KHEJRI placebo RZ,0.16,100
+aasf,E4,NSGA-II seeded,KHEJRI placebo RZ,0.15,100
+aasf,E4,QCOEM-like,KHEJRI placebo RZ,0.01,100
+aasf,E4,QCOEM-like + RZ,KHEJRI placebo RZ,0.32,100
+aasf,E4,Random search,KHEJRI placebo RZ,0.0,100
+aasf,E4,EFT,KHEJRI w/o RZ,0.0,100
+aasf,E4,Heuristic portfolio,KHEJRI w/o RZ,0.0,100
+aasf,E4,KHEJRI,KHEJRI w/o RZ,0.11,100
+aasf,E4,KHEJRI placebo RZ,KHEJRI w/o RZ,0.07,100
+aasf,E4,KHEJRI w/o seeds,KHEJRI w/o RZ,0.19,100
+aasf,E4,NSGA-II,KHEJRI w/o RZ,0.0,100
+aasf,E4,NSGA-II matched,KHEJRI w/o RZ,0.2,100
+aasf,E4,NSGA-II matched + restarts,KHEJRI w/o RZ,0.18,100
+aasf,E4,NSGA-II seeded,KHEJRI w/o RZ,0.16,100
+aasf,E4,QCOEM-like,KHEJRI w/o RZ,0.0,100
+aasf,E4,QCOEM-like + RZ,KHEJRI w/o RZ,0.29,100
+aasf,E4,Random search,KHEJRI w/o RZ,0.0,100
+aasf,E4,EFT,KHEJRI w/o seeds,0.0,100
+aasf,E4,Heuristic portfolio,KHEJRI w/o seeds,0.0,100
+aasf,E4,KHEJRI,KHEJRI w/o seeds,0.49,100
+aasf,E4,KHEJRI placebo RZ,KHEJRI w/o seeds,0.48,100
+aasf,E4,KHEJRI w/o RZ,KHEJRI w/o seeds,0.49,100
+aasf,E4,NSGA-II,KHEJRI w/o seeds,0.72,100
+aasf,E4,NSGA-II matched,KHEJRI w/o seeds,0.49,100
+aasf,E4,NSGA-II matched + restarts,KHEJRI w/o seeds,0.51,100
+aasf,E4,NSGA-II seeded,KHEJRI w/o seeds,0.49,100
+aasf,E4,QCOEM-like,KHEJRI w/o seeds,0.55,100
+aasf,E4,QCOEM-like + RZ,KHEJRI w/o seeds,0.18,100
+aasf,E4,Random search,KHEJRI w/o seeds,0.0,100
+aasf,E4,EFT,NSGA-II,0.0,100
+aasf,E4,Heuristic portfolio,NSGA-II,0.0,100
+aasf,E4,KHEJRI,NSGA-II,0.0,100
+aasf,E4,KHEJRI placebo RZ,NSGA-II,0.0,100
+aasf,E4,KHEJRI w/o RZ,NSGA-II,0.0,100
+aasf,E4,KHEJRI w/o seeds,NSGA-II,0.0,100
+aasf,E4,NSGA-II matched,NSGA-II,0.0,100
+aasf,E4,NSGA-II matched + restarts,NSGA-II,0.01,100
+aasf,E4,NSGA-II seeded,NSGA-II,0.0,100
+aasf,E4,QCOEM-like,NSGA-II,0.0,100
+aasf,E4,QCOEM-like + RZ,NSGA-II,0.0,100
+aasf,E4,Random search,NSGA-II,0.0,100
+aasf,E4,EFT,NSGA-II matched,0.0,100
+aasf,E4,Heuristic portfolio,NSGA-II matched,0.0,100
+aasf,E4,KHEJRI,NSGA-II matched,0.09,100
+aasf,E4,KHEJRI placebo RZ,NSGA-II matched,0.03,100
+aasf,E4,KHEJRI w/o RZ,NSGA-II matched,0.02,100
+aasf,E4,KHEJRI w/o seeds,NSGA-II matched,0.07,100
+aasf,E4,NSGA-II,NSGA-II matched,0.0,100
+aasf,E4,NSGA-II matched + restarts,NSGA-II matched,0.03,100
+aasf,E4,NSGA-II seeded,NSGA-II matched,0.03,100
+aasf,E4,QCOEM-like,NSGA-II matched,0.0,100
+aasf,E4,QCOEM-like + RZ,NSGA-II matched,0.18,100
+aasf,E4,Random search,NSGA-II matched,0.0,100
+aasf,E4,EFT,NSGA-II matched + restarts,0.0,100
+aasf,E4,Heuristic portfolio,NSGA-II matched + restarts,0.0,100
+aasf,E4,KHEJRI,NSGA-II matched + restarts,0.07,100
+aasf,E4,KHEJRI placebo RZ,NSGA-II matched + restarts,0.01,100
+aasf,E4,KHEJRI w/o RZ,NSGA-II matched + restarts,0.03,100
+aasf,E4,KHEJRI w/o seeds,NSGA-II matched + restarts,0.09,100
+aasf,E4,NSGA-II,NSGA-II matched + restarts,0.0,100
+aasf,E4,NSGA-II matched,NSGA-II matched + restarts,0.05,100
+aasf,E4,NSGA-II seeded,NSGA-II matched + restarts,0.07,100
+aasf,E4,QCOEM-like,NSGA-II matched + restarts,0.0,100
+aasf,E4,QCOEM-like + RZ,NSGA-II matched + restarts,0.2,100
+aasf,E4,Random search,NSGA-II matched + restarts,0.0,100
+aasf,E4,EFT,NSGA-II seeded,0.0,100
+aasf,E4,Heuristic portfolio,NSGA-II seeded,0.0,100
+aasf,E4,KHEJRI,NSGA-II seeded,0.05,100
+aasf,E4,KHEJRI placebo RZ,NSGA-II seeded,0.05,100
+aasf,E4,KHEJRI w/o RZ,NSGA-II seeded,0.07,100
+aasf,E4,KHEJRI w/o seeds,NSGA-II seeded,0.11,100
+aasf,E4,NSGA-II,NSGA-II seeded,0.0,100
+aasf,E4,NSGA-II matched,NSGA-II seeded,0.07,100
+aasf,E4,NSGA-II matched + restarts,NSGA-II seeded,0.05,100
+aasf,E4,QCOEM-like,NSGA-II seeded,0.0,100
+aasf,E4,QCOEM-like + RZ,NSGA-II seeded,0.19,100
+aasf,E4,Random search,NSGA-II seeded,0.0,100
+aasf,E4,EFT,QCOEM-like,0.0,100
+aasf,E4,Heuristic portfolio,QCOEM-like,0.0,100
+aasf,E4,KHEJRI,QCOEM-like,0.13,100
+aasf,E4,KHEJRI placebo RZ,QCOEM-like,0.15,100
+aasf,E4,KHEJRI w/o RZ,QCOEM-like,0.15,100
+aasf,E4,KHEJRI w/o seeds,QCOEM-like,0.03,100
+aasf,E4,NSGA-II,QCOEM-like,0.75,100
+aasf,E4,NSGA-II matched,QCOEM-like,0.21,100
+aasf,E4,NSGA-II matched + restarts,QCOEM-like,0.18,100
+aasf,E4,NSGA-II seeded,QCOEM-like,0.18,100
+aasf,E4,QCOEM-like + RZ,QCOEM-like,0.01,100
+aasf,E4,Random search,QCOEM-like,0.0,100
+aasf,E4,EFT,QCOEM-like + RZ,0.0,100
+aasf,E4,Heuristic portfolio,QCOEM-like + RZ,0.0,100
+aasf,E4,KHEJRI,QCOEM-like + RZ,0.28,100
+aasf,E4,KHEJRI placebo RZ,QCOEM-like + RZ,0.25,100
+aasf,E4,KHEJRI w/o RZ,QCOEM-like + RZ,0.28,100
+aasf,E4,KHEJRI w/o seeds,QCOEM-like + RZ,0.15,100
+aasf,E4,NSGA-II,QCOEM-like + RZ,0.38,100
+aasf,E4,NSGA-II matched,QCOEM-like + RZ,0.35,100
+aasf,E4,NSGA-II matched + restarts,QCOEM-like + RZ,0.32,100
+aasf,E4,NSGA-II seeded,QCOEM-like + RZ,0.35,100
+aasf,E4,QCOEM-like,QCOEM-like + RZ,0.26,100
+aasf,E4,Random search,QCOEM-like + RZ,0.0,100
+aasf,E4,EFT,Random search,0.0,100
+aasf,E4,Heuristic portfolio,Random search,0.0,100
+aasf,E4,KHEJRI,Random search,0.98,100
+aasf,E4,KHEJRI placebo RZ,Random search,0.98,100
+aasf,E4,KHEJRI w/o RZ,Random search,0.99,100
+aasf,E4,KHEJRI w/o seeds,Random search,0.77,100
+aasf,E4,NSGA-II,Random search,1.0,100
+aasf,E4,NSGA-II matched,Random search,0.99,100
+aasf,E4,NSGA-II matched + restarts,Random search,0.97,100
+aasf,E4,NSGA-II seeded,Random search,0.99,100
+aasf,E4,QCOEM-like,Random search,0.85,100
+aasf,E4,QCOEM-like + RZ,Random search,0.7,100

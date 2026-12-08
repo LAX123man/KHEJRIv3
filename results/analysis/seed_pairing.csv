@@ -1,0 +1,66 @@
+env,method,instances,seeds,runs,same_instances,same_seeds
+E1,EFT,10,1,10,True,True
+E1,Heuristic portfolio,10,1,10,True,True
+E1,KHEJRI,10,10,100,True,True
+E1,KHEJRI placebo RZ,10,10,100,True,True
+E1,KHEJRI w/o RZ,10,10,100,True,True
+E1,KHEJRI w/o seeds,10,10,100,True,True
+E1,NSGA-II,10,10,100,True,True
+E1,NSGA-II matched,10,10,100,True,True
+E1,NSGA-II matched + restarts,10,10,100,True,True
+E1,NSGA-II seeded,10,10,100,True,True
+E1,QCOEM-like,10,10,100,True,True
+E1,QCOEM-like + RZ,10,10,100,True,True
+E1,Random search,10,10,100,True,True
+E2,EFT,10,1,10,True,True
+E2,Heuristic portfolio,10,1,10,True,True
+E2,KHEJRI,10,10,100,True,True
+E2,KHEJRI placebo RZ,10,10,100,True,True
+E2,KHEJRI w/o RZ,10,10,100,True,True
+E2,KHEJRI w/o seeds,10,10,100,True,True
+E2,NSGA-II,10,10,100,True,True
+E2,NSGA-II matched,10,10,100,True,True
+E2,NSGA-II matched + restarts,10,10,100,True,True
+E2,NSGA-II seeded,10,10,100,True,True
+E2,QCOEM-like,10,10,100,True,True
+E2,QCOEM-like + RZ,10,10,100,True,True
+E2,Random search,10,10,100,True,True
+E3,EFT,10,1,10,True,True
+E3,Heuristic portfolio,10,1,10,True,True
+E3,KHEJRI,10,10,100,True,True
+E3,KHEJRI placebo RZ,10,10,100,True,True
+E3,KHEJRI w/o RZ,10,10,100,True,True
+E3,KHEJRI w/o seeds,10,10,100,True,True
+E3,NSGA-II,10,10,100,True,True
+E3,NSGA-II matched,10,10,100,True,True
+E3,NSGA-II matched + restarts,10,10,100,True,True
+E3,NSGA-II seeded,10,10,100,True,True
+E3,QCOEM-like,10,10,100,True,True
+E3,QCOEM-like + RZ,10,10,100,True,True
+E3,Random search,10,10,100,True,True
+E3o,EFT,10,1,10,True,True
+E3o,Heuristic portfolio,10,1,10,True,True
+E3o,KHEJRI,10,10,100,True,True
+E3o,KHEJRI placebo RZ,10,10,100,True,True
+E3o,KHEJRI w/o RZ,10,10,100,True,True
+E3o,KHEJRI w/o seeds,10,10,100,True,True
+E3o,NSGA-II,10,10,100,True,True
+E3o,NSGA-II matched,10,10,100,True,True
+E3o,NSGA-II matched + restarts,10,10,100,True,True
+E3o,NSGA-II seeded,10,10,100,True,True
+E3o,QCOEM-like,10,10,100,True,True
+E3o,QCOEM-like + RZ,10,10,100,True,True
+E3o,Random search,10,10,100,True,True
+E4,EFT,10,1,10,True,True
+E4,Heuristic portfolio,10,1,10,True,True
+E4,KHEJRI,10,10,100,True,True
+E4,KHEJRI placebo RZ,10,10,100,True,True
+E4,KHEJRI w/o RZ,10,10,100,True,True
+E4,KHEJRI w/o seeds,10,10,100,True,True
+E4,NSGA-II,10,10,100,True,True
+E4,NSGA-II matched,10,10,100,True,True
+E4,NSGA-II matched + restarts,10,10,100,True,True
+E4,NSGA-II seeded,10,10,100,True,True
+E4,QCOEM-like,10,10,100,True,True
+E4,QCOEM-like + RZ,10,10,100,True,True
+E4,Random search,10,10,100,True,True

@@ -1,0 +1,13 @@
+env,regime,kendall_tau
+E1,K: 27-qubit QNode untranspiled,0.9285714285714285
+E1,T x 1.5: routing 50% worse,0.9999999999999998
+E1,U: untranspiled everywhere,0.9285714285714285
+E2,K: 27-qubit QNode untranspiled,0.9285714285714285
+E2,T x 1.5: routing 50% worse,0.9285714285714285
+E2,U: untranspiled everywhere,0.9285714285714285
+E3,K: 27-qubit QNode untranspiled,0.9999999999999998
+E3,T x 1.5: routing 50% worse,0.9285714285714285
+E3,U: untranspiled everywhere,0.9999999999999998
+E4,K: 27-qubit QNode untranspiled,0.9285714285714285
+E4,T x 1.5: routing 50% worse,0.9285714285714285
+E4,U: untranspiled everywhere,0.9285714285714285

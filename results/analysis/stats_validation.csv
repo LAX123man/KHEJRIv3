@@ -1,0 +1,14 @@
+check,passed,detail
+"one row per (instance, env, method, seed)",True,0 duplicates
+every method on the same instances,True,instances per cell: [np.int64(10)]
+stochastic methods share the same seed set on every instance,True,distinct seed sets: 1
+evals equals the budget for every searching method,True,"min 1040, max 1040"
+test unit = instance mean,True,"10 instances, 10 seeds averaged inside each"
+"all (env, competitor) pairs present in both",True,60 / 60 / 60
+recomputed mean_diff matches,True,max relative error 3.29e-11
+recomputed dz matches,True,max relative error 3.28e-11
+recomputed a12 matches,True,max relative error 0.00e+00
+recomputed p matches,True,max relative error 0.00e+00
+recomputed p_holm matches,True,max relative error 0.00e+00
+recomputed wins matches,True,max relative error 0.00e+00
+recomputed n matches,True,max relative error 0.00e+00

@@ -1,0 +1,5 @@
+regime,rz_removed_pct
+T: transpiled everywhere,59.70902873365643
+K: 27-qubit QNode untranspiled,70.16365131683517
+U: untranspiled everywhere,58.67641647958353
+T x 1.5: routing 50% worse,59.70902873365643
