@@ -48,7 +48,7 @@ dominate after scaling each objective to [0, 1], up to the reference point (1.1,
 
 ### The idea of KHEJRI: root zones
 <div align="justify">
-For circuit i, QNode k **dominates** QNode j when it is at least as fast and at least as accurate for that circuit (t<sub>ik</sub> ≤ t<sub>ij</sub> and λ<sub>ik</sub> ≤ λ<sub>ij</sub>, with one of them strictly smaller). The **root zone** R<sub>i</sub> is the set of feasible QNodes that no other feasible QNode dominates. Placing a circuit outside its root zone can never improve its own execution time or error, so KHEJRI searches only inside the root zones:
+For circuit i, QNode k dominates QNode j when it is at least as fast and at least as accurate for that circuit (t<sub>ik</sub> ≤ t<sub>ij</sub> and λ<sub>ik</sub> ≤ λ<sub>ij</sub>, with one of them strictly smaller). The **root zone** R<sub>i</sub> is the set of feasible QNodes that no other feasible QNode dominates. Placing a circuit outside its root zone can never improve its own execution time or error, so KHEJRI searches only inside the root zones:
 
 * under the serial queue (E1) this loses no Pareto-optimal schedule (Proposition 2 of the paper);
 * under per-QNode queues (E2–E4) a dominated QNode can still be useful when the root-zone QNodes are
