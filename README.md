@@ -212,7 +212,7 @@ print("waiting per circuit, execution time, error exposure:", res.Zr[k] / [inst.
 
 <div align="justify">
 
-**Model.** (See section 1.) Execution time t<sub>ij</sub> = L<sub>ij</sub> / C<sub>j</sub> · s<sub>i</sub> (s<sub>i</sub> shots); error exposure λ<sub>ij</sub> = −L<sub>ij</sub> ln(1 − e<sub>j</sub>), the negative logarithm of the success probability when every layer fails independently with probability e<sub>j</sub>. E1 serves circuits on one global server in arrival order; E2 keeps one FIFO queue per QNode; E3 adds maintenance windows that block starts (E3o: windows block any overlap); E4 scales the error exposure with the time since the last calibration.
+**Model.**  Execution time t<sub>ij</sub> = L<sub>ij</sub> / C<sub>j</sub> · s<sub>i</sub> (s<sub>i</sub> shots); error exposure λ<sub>ij</sub> = −L<sub>ij</sub> ln(1 − e<sub>j</sub>), the negative logarithm of the success probability when every layer fails independently with probability e<sub>j</sub>. E1 serves circuits on one global server in arrival order; E2 keeps one FIFO queue per QNode; E3 adds maintenance windows that block starts (E3o: windows block any overlap); E4 scales the error exposure with the time since the last calibration.
 
 **QAISim.** `khejri/qaisim_adapter.py` reads episodes of the QAISim environment as instances, and `python -m khejri run_qaisim` plans them with every method and executes the plans in QAISim. The folder that contains `qaisim/` is found by searching upwards from the working directory, or given with `--repo-root`. QAISim is not a dependency; run `python -m khejri check_qaisim` on your checkout first (the evaluator's waiting time must equal the environment's).
 
@@ -294,7 +294,7 @@ Every experiment command accepts `--quick` (a small smoke run), `--workers N` (d
 
 **Seeds.** Instance k of an experiment uses seed k plus the offset of that experiment (main 0–9, fleets 300–309, confirmatory 7000–7029, see the protocol below), its environment draws use the same seed, and run s of a method uses seed s. Re-running a command reproduces its CSV with the same package versions.
 
-**The paper's run.** The paper reports the authors' second complete run of 5 December 2026 (12 worker processes, WSL on Windows). It repeats the first complete run of that day result for result: every hypervolume, deployed objective and exactness check is identical, and only run times differ.
+**The paper's run.** The paper reports the authors' second complete run of 5 December 2026 (12 worker processes, WSL on Windows).
 
 **Reproducibility across machines.** On one machine every command reproduces its CSV exactly. On another processor the last bits of some floating-point sums can differ, which changes how ties between equally good partial schedules are broken in the beam engine and, rarely, in the evolutionary engine. Comparing the run above with an independent run on a two-core Linux machine: every hypervolume in `results/` except `fleets.csv` was identical; in `results/fleets.csv` and in `results_confirm/`, where the beam engine is run, 3 to 28% of the runs differed, by at most 0.03 in hypervolume and by about 10<sup>-6</sup> on average, and no test result or conclusion changes. Run times depend on the machine.
 
@@ -322,6 +322,6 @@ Every experiment command accepts `--quick` (a small smoke run), `--workers N` (d
 
 * The beam engine places circuits one at a time in the queue model, so it needs the queue state of the environment, not only a black-box objective.
 * The error exposure is a model: it uses one error rate per device and ignores readout, idling and crosstalk errors. It was compared with noisy simulation (`python -m khejri transpile_study`), not with hardware.
-* The QAISim episodes are read through the adapter and are not part of the shipped results, because the QAISim dataset is not distributed with this repository.
+* The QAISim episodes are read through the adapter and are not part of the shipped results, because the QAISim dataset is not distributed with this repository. Earlier run was done with the QAISIm simulator only.
 * The plant-inspired methods and MOEA/D are re-implemented from their published descriptions.
 </div>
