@@ -1,6 +1,7 @@
 # KHEJRI quantum task scheduler
-
-
+<p align="justify">
+KHEJRI is named after the khejri tree <em>Prosopis cineraria</em>, the characteristic tree of the Thar Desert, which has shallow lateral roots and a deep taproot and recovers from heavy lopping. <strong>KHEJRI</strong> is multipurpose tree renowned for its ecological resilience and ability to support diverse life forms in harsh environments. Similar to the tree's interconnected roots, trunk, and branches, KHEJRI employs a structured, multi-objective search strategy to explore and manage complex quantum cloud scheduling decisions. Just as the <strong>KHEJRI</strong> tree provides multiple ecological benefits, KHEJRI is designed as a versatile scheduling framework for resource-efficient and fidelity-aware quantum cloud task allocation.
+</p>
 Every command is run from the repository root as `python -m khejri <command> [options]`;
 `python -m khejri` lists the commands and `python -m khejri <command> --help` gives the options of one.
 
@@ -30,9 +31,9 @@ and a schedule is judged by three objectives, all minimised:
 
 <p align="justify">
 Fast QNodes are often noisy and accurate ones are often busy, so no single schedule is best in all
-three: the answer is a **Pareto front**, the set of schedules that no other schedule beats in every
-objective. Fronts are compared by their **hypervolume** (HV): the volume of objective space they
-dominate after scaling each objective to [0, 1], up to the reference point (1.1, 1.1, 1.1); larger is better, and the largest possible value is 1.331. From the front the broker deploys one schedule, by the **ε rule** (lowest error exposure among schedules whose waiting time is within ε = 0.25 of the front's range from the shortest) or by the **AASF rule** (the smallest achievement scalarising function with equal weights on the objectives scaled to the front's range, i.e. the schedule closest to the front's ideal point).
+three: the answer is a <strong>Pareto front</strong>, the set of schedules that no other schedule beats in every
+objective. Fronts are compared by their <strong>hypervolume</strong> (HV): the volume of objective space they
+dominate after scaling each objective to [0, 1], up to the reference point (1.1, 1.1, 1.1); larger is better, and the largest possible value is 1.331. From the front the broker deploys one schedule, by the <strong>ε rule</strong> (lowest error exposure among schedules whose waiting time is within ε = 0.25 of the front's range from the shortest) or by the <strong>AASF rule</strong> (the smallest achievement scalarising function with equal weights on the objectives scaled to the front's range, i.e. the schedule closest to the front's ideal point).
 </p>
 
 
@@ -48,7 +49,7 @@ dominate after scaling each objective to [0, 1], up to the reference point (1.1,
 
 ### The idea of KHEJRI: root zones
 <div align="justify">
-For circuit i, QNode k dominates QNode j when it is at least as fast and at least as accurate for that circuit (t<sub>ik</sub> ≤ t<sub>ij</sub> and λ<sub>ik</sub> ≤ λ<sub>ij</sub>, with one of them strictly smaller). The **root zone** R<sub>i</sub> is the set of feasible QNodes that no other feasible QNode dominates. Placing a circuit outside its root zone can never improve its own execution time or error, so KHEJRI searches only inside the root zones:
+For circuit i, QNode k <strong>dominates</strong> QNode j when it is at least as fast and at least as accurate for that circuit (t<sub>ik</sub> ≤ t<sub>ij</sub> and λ<sub>ik</sub> ≤ λ<sub>ij</sub>, with one of them strictly smaller). The <strong>root zone</strong> R<sub>i</sub> is the set of feasible QNodes that no other feasible QNode dominates. Placing a circuit outside its root zone can never improve its own execution time or error, so KHEJRI searches only inside the root zones:
 
 * under the serial queue (E1) this loses no Pareto-optimal schedule (Proposition 2 of the paper);
 * under per-QNode queues (E2–E4) a dominated QNode can still be useful when the root-zone QNodes are
